@@ -69,6 +69,8 @@ def normalize_category(raw_text: str) -> str:
         return "영상/콘텐츠"
     if any(k in t for k in ["문학", "글", "시나리오", "소설", "에세이", "수기", "논문", "독후감"]):
         return "문학/콘텐츠"
+    if any(k in t for k in ["대외활동", "서포터즈", "기자단", "멘토", "봉사", "동아리", "앰버서더", "마케터", "부트캠프", "교육", "인턴", "체험단"]):
+        return "대외활동/서포터즈"
     return "기획/아이디어"
 
 
@@ -238,7 +240,7 @@ def fetch_wevity_engineering(session: requests.Session, pages: int, today: date)
         (22, "과학/공학"),
         (26, "취업/창업"),
     ]
-    sub_pages = min(pages, 5)
+    sub_pages = pages
     for cidx, hint in eng_boards:
         for page in range(1, sub_pages + 1):
             url = f"https://www.wevity.com/?c=find&s=1&gub=1&cidx={cidx}&gp={page}"
@@ -256,8 +258,34 @@ def fetch_wevity_engineering(session: requests.Session, pages: int, today: date)
     return results
 
 
-def fetch_linkareer(session: requests.Session, pages: int, today: date) -> list[dict[str, Any]]:
-    """링커리어(linkareer.com) 공개 GraphQL API에서 공모전 수집."""
+def fetch_wevity_activities(session: requests.Session, pages: int, today: date) -> list[dict[str, Any]]:
+    """위비티(wevity.com) 대외활동/서포터즈 수집."""
+    results: list[dict[str, Any]] = []
+    base_url = "https://www.wevity.com/"
+    for page in range(1, pages + 1):
+        url = f"https://www.wevity.com/?c=active&s=1&gub=1&gp={page}"
+        try:
+            resp = session.get(url, headers=HEADERS, timeout=12)
+            resp.raise_for_status()
+            batch = _parse_wevity_page(resp.text, base_url, today, default_cat_hint="대외활동 서포터즈")
+            if not batch:
+                break
+            results.extend(batch)
+            time.sleep(0.35)
+        except Exception as exc:
+            print(f"[위비티 대외활동 p.{page}] 수집 실패: {exc}", file=sys.stderr)
+            break
+    return results
+
+
+def fetch_linkareer(
+    session: requests.Session,
+    pages: int,
+    today: date,
+    activity_type_id: str = "3",
+    type_label: str = "공모전",
+) -> list[dict[str, Any]]:
+    """링커리어(linkareer.com) 공개 GraphQL API에서 공모전(3) 및 대외활동(1) 수집."""
     results: list[dict[str, Any]] = []
     api_url = "https://api.linkareer.com/graphql"
     query = """
@@ -278,7 +306,7 @@ def fetch_linkareer(session: requests.Session, pages: int, today: date) -> list[
         payload = {
             "operationName": "ActivityList",
             "variables": {
-                "filterBy": {"status": "OPEN", "activityTypeID": "3"},
+                "filterBy": {"status": "OPEN", "activityTypeID": activity_type_id},
                 "page": page,
                 "pageSize": 30,
             },
@@ -316,7 +344,7 @@ def fetch_linkareer(session: requests.Session, pages: int, today: date) -> list[
                     else today.isoformat()
                 )
                 cats = " ".join(c.get("name", "") for c in (item.get("categories") or []))
-                category = normalize_category(f"{cats} {title}")
+                category = normalize_category(f"{cats} {title} {type_label}")
                 tags, base_score, reason = score_for_konkuk_ee(title, category, organizer)
                 results.append(
                     {
@@ -340,17 +368,17 @@ def fetch_linkareer(session: requests.Session, pages: int, today: date) -> list[
                 )
             time.sleep(0.4)
         except Exception as exc:
-            print(f"[링커리어 p.{page}] 수집 실패: {exc}", file=sys.stderr)
+            print(f"[링커리어 {type_label} p.{page}] 수집 실패: {exc}", file=sys.stderr)
             break
     return results
 
 
-def fetch_allcon(session: requests.Session, pages: int, today: date) -> list[dict[str, Any]]:
+def fetch_allcon(session: requests.Session, pages: int, today: date, kind: str = "contest") -> list[dict[str, Any]]:
     """올콘(all-con.co.kr) 공모전 목록 수집."""
     results: list[dict[str, Any]] = []
     base_url = "https://www.all-con.co.kr/"
     for page in range(1, pages + 1):
-        url = f"https://www.all-con.co.kr/list/contest/1/{page}?sortname=cl_order&sortorder=asc"
+        url = f"https://www.all-con.co.kr/list/{kind}/1/{page}?sortname=cl_order&sortorder=asc"
         try:
             resp = session.get(url, headers=HEADERS, timeout=12)
             resp.raise_for_status()
@@ -358,7 +386,7 @@ def fetch_allcon(session: requests.Session, pages: int, today: date) -> list[dic
             rows = soup.select("table tbody tr")
             page_count = 0
             for tr in rows:
-                a = tr.select_one("a[href*='/view/contest/']")
+                a = tr.select_one(f"a[href*='/view/{kind}/']") or tr.select_one("a[href*='/view/']")
                 if not a:
                     continue
                 title = a.get_text(" ", strip=True)
@@ -367,7 +395,7 @@ def fetch_allcon(session: requests.Session, pages: int, today: date) -> list[dic
                 row_text = " ".join(tds)
                 organizer = tds[1] if len(tds) > 1 and tds[1] else "주최사 확인"
                 deadline = parse_dday_to_deadline(row_text, today)
-                category = normalize_category(f"{row_text} {title}")
+                category = normalize_category(f"{row_text} {title} {'대외활동' if kind == 'activity' else ''}")
                 tags, base_score, reason = score_for_konkuk_ee(title, category, organizer)
                 results.append(
                     {
@@ -457,7 +485,7 @@ def fetch_contestkorea(session: requests.Session, pages: int, today: date) -> li
         ("", "전체"),
         ("030310001", "학문·과학·IT"),
     ]
-    sub_pages = min(pages, 6)
+    sub_pages = pages
     for bcode, hint in boards:
         for page in range(1, sub_pages + 1):
             qs = f"int_gbn=1&displayrow=20&page={page}"
@@ -514,8 +542,8 @@ def fetch_dacon(session: requests.Session, today: date) -> list[dict[str, Any]]:
     """데이콘(dacon.io) 진행중 AI·데이터·공학 경진대회 수집."""
     results: list[dict[str, Any]] = []
     api_urls = [
-        "https://app.dacon.io/api/v1/competition/list?page=1&size=30&status=OPEN",
-        "https://app.dacon.io/api/v1/competition/list?offset=0&range=30&type=official",
+        "https://app.dacon.io/api/v1/competition/list?page=1&size=100&status=OPEN",
+        "https://app.dacon.io/api/v1/competition/list?offset=0&range=100&type=official",
     ]
     for api_url in api_urls:
         try:
@@ -608,10 +636,13 @@ def run_once(
     print(f"[{datetime.now().strftime('%Y-%m-%d %H:%M:%S')}] 국내 공모전 확장 수집 시작 (사이트당 최대 {pages}페이지)...")
 
     sources: list[tuple[str, list[dict[str, Any]]]] = [
-        ("위비티(전체)", fetch_wevity(session, pages, today)),
+        ("위비티(공모전)", fetch_wevity(session, pages, today)),
         ("위비티(공학/IT)", fetch_wevity_engineering(session, pages, today)),
-        ("링커리어", fetch_linkareer(session, pages, today)),
-        ("올콘", fetch_allcon(session, pages, today)),
+        ("위비티(대외활동)", fetch_wevity_activities(session, pages, today)),
+        ("링커리어(공모전)", fetch_linkareer(session, pages, today, "3", "공모전")),
+        ("링커리어(대외활동)", fetch_linkareer(session, pages, today, "1", "대외활동")),
+        ("올콘(공모전)", fetch_allcon(session, pages, today, "contest")),
+        ("올콘(대외활동)", fetch_allcon(session, pages, today, "activity")),
         ("씽굿", fetch_thinkgood(session, pages, today)),
         ("콘테스트코리아", fetch_contestkorea(session, pages, today)),
         ("데이콘", fetch_dacon(session, today)),
