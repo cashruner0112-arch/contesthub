@@ -1,0 +1,39 @@
+name: Update Contests Dashboard
+
+on:
+  schedule:
+    - cron: '0 0 * * *'
+    - cron: '0 9 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  collect-and-publish:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Install dependencies
+        run: pip install -r requirements.txt
+
+      - name: Collect latest contests & build index.html
+        env:
+          TZ: Asia/Seoul
+        run: |
+          python fetch_contests.py --pages 3 --output contests.json --template template.html --html-out index.html
+
+      - name: Commit & push updated dashboard
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add contests.json index.html
+          git diff --staged --quiet || git commit -m "chore: update contests ($(date +'%Y-%m-%d %H:%M KST'))"
+          git push
