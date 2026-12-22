@@ -258,6 +258,87 @@
         </button>
       </div>
 
+      <!-- Google Calendar Live Sync Bar -->
+      <div class="bg-white rounded-2xl p-4 border border-indigo-200/80 shadow-sm flex flex-col md:flex-row md:items-center justify-between gap-3">
+        <div class="flex items-center gap-3">
+          <div class="w-10 h-10 rounded-xl bg-blue-50 border border-blue-200 text-blue-600 flex items-center justify-center shrink-0">
+            <i data-lucide="calendar-check" class="w-5 h-5"></i>
+          </div>
+          <div>
+            <div class="flex items-center gap-2 flex-wrap">
+              <h3 class="text-sm font-bold text-slate-900">Google 캘린더 실시간 양방향 연동</h3>
+              <span id="gcalStatusBadge" class="px-2 py-0.5 rounded-full text-[11px] font-bold bg-slate-100 text-slate-600">미연결</span>
+            </div>
+            <p id="gcalStatusDesc" class="text-xs text-slate-500 mt-0.5">Google 계정으로 연결하면 내 구글 캘린더 일정을 달력에 함께 띄우고, 참가 공고를 알림까지 원클릭 자동 등록할 수 있습니다.</p>
+          </div>
+        </div>
+
+        <div class="flex flex-wrap items-center gap-2 shrink-0">
+          <button id="btnOpenGcalSetup" type="button" class="inline-flex items-center gap-1.5 px-3 py-2 rounded-xl border border-slate-200 hover:bg-slate-50 text-slate-700 text-xs font-semibold transition">
+            <i data-lucide="key-round" class="w-3.5 h-3.5"></i>
+            <span>연동 설정</span>
+          </button>
+          <button id="btnGcalConnect" type="button" class="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl bg-blue-600 hover:bg-blue-700 text-white text-xs font-semibold shadow-xs transition">
+            <i data-lucide="log-in" class="w-3.5 h-3.5"></i>
+            <span id="btnGcalConnectText">Google 캘린더 연결</span>
+          </button>
+          <button id="btnGcalSyncAll" type="button" class="hidden inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl ku-gradient hover:opacity-95 text-white text-xs font-semibold shadow-xs transition">
+            <i data-lucide="refresh-cw" class="w-3.5 h-3.5"></i>
+            <span>참가 공고 일괄 등록</span>
+          </button>
+          <button id="btnGcalDisconnect" type="button" class="hidden px-2.5 py-2 rounded-xl border border-slate-200 hover:bg-rose-50 hover:text-rose-600 text-slate-500 text-xs font-semibold transition">
+            해제
+          </button>
+        </div>
+      </div>
+
+      <!-- Interactive Monthly Calendar (Google Calendar Style) -->
+      <div class="bg-white rounded-2xl border border-slate-200/80 shadow-sm overflow-hidden">
+        <div class="px-4 sm:px-5 py-3.5 border-b border-slate-100 flex flex-col sm:flex-row sm:items-center justify-between gap-3 bg-slate-50/70">
+          <div class="flex items-center gap-2">
+            <button id="btnCalPrevMonth" type="button" class="p-1.5 rounded-lg border border-slate-200 bg-white hover:bg-slate-100 text-slate-700 transition" aria-label="이전 달">
+              <i data-lucide="chevron-left" class="w-4 h-4"></i>
+            </button>
+            <button id="btnCalToday" type="button" class="px-3 py-1.5 rounded-lg border border-slate-200 bg-white hover:bg-slate-100 text-xs font-semibold text-slate-700 transition">
+              오늘
+            </button>
+            <button id="btnCalNextMonth" type="button" class="p-1.5 rounded-lg border border-slate-200 bg-white hover:bg-slate-100 text-slate-700 transition" aria-label="다음 달">
+              <i data-lucide="chevron-right" class="w-4 h-4"></i>
+            </button>
+            <h3 id="calMonthTitle" class="text-base sm:text-lg font-bold text-slate-900 ml-1">2026년 12월</h3>
+          </div>
+
+          <div class="flex flex-wrap items-center gap-2">
+            <div class="inline-flex p-0.5 rounded-lg bg-slate-200/70 text-xs font-semibold">
+              <button id="btnCalScopeAll" type="button" class="px-2.5 py-1.5 rounded-md bg-white text-slate-900 shadow-xs transition">전체 공고 포함</button>
+              <button id="btnCalScopeJoined" type="button" class="px-2.5 py-1.5 rounded-md text-slate-600 hover:text-slate-900 transition">내 참가 일정만</button>
+            </div>
+            <div class="flex items-center gap-2.5 text-[11px] text-slate-600 pl-1">
+              <span class="inline-flex items-center gap-1"><span class="w-2.5 h-2.5 rounded-xs bg-rose-500"></span>참가 마감</span>
+              <span class="inline-flex items-center gap-1"><span class="w-2.5 h-2.5 rounded-xs bg-indigo-500"></span>참가 발표</span>
+              <span class="inline-flex items-center gap-1"><span class="w-2.5 h-2.5 rounded-xs bg-emerald-500/80"></span>전체 마감</span>
+              <span class="inline-flex items-center gap-1"><span class="w-2.5 h-2.5 rounded-xs bg-blue-500"></span>내 구글 일정</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Weekday Header -->
+        <div class="grid grid-cols-7 border-b border-slate-200 bg-slate-50 text-center text-[11px] font-bold py-2">
+          <div class="text-rose-500">일</div>
+          <div class="text-slate-600">월</div>
+          <div class="text-slate-600">화</div>
+          <div class="text-slate-600">수</div>
+          <div class="text-slate-600">목</div>
+          <div class="text-slate-600">금</div>
+          <div class="text-blue-600">토</div>
+        </div>
+
+        <!-- Calendar Grid -->
+        <div id="monthlyCalendarGrid" class="grid grid-cols-7 divide-x divide-y divide-slate-100 bg-white">
+          <!-- Rendered calendar cells -->
+        </div>
+      </div>
+
       <div id="myScheduleList" class="space-y-3">
         <!-- Rendered participating contests -->
       </div>
@@ -324,6 +405,10 @@
         </div>
 
         <div class="space-y-2 pt-2">
+          <button id="btnGcalApiDirectPush" type="button" class="w-full inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded-xl bg-blue-600 hover:bg-blue-700 text-white text-xs sm:text-sm font-semibold shadow-sm transition">
+            <i data-lucide="sparkles" class="w-4 h-4"></i>
+            <span>연동된 내 구글 캘린더에 마감일·발표일·알림 바로 자동 등록</span>
+          </button>
           <div class="grid grid-cols-1 sm:grid-cols-2 gap-2">
             <a id="btnGcalDeadline" href="https://calendar.google.com" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center gap-1.5 px-4 py-2.5 rounded-xl bg-indigo-600 hover:bg-indigo-700 text-white text-xs sm:text-sm font-semibold transition">
               <i data-lucide="external-link" class="w-4 h-4"></i>
@@ -540,6 +625,49 @@
     </div>
   </div>
 
+  <!-- Google Calendar API Setup Modal -->
+  <div id="gcalSetupModal" class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-slate-900/50 backdrop-blur-xs">
+    <div class="bg-white rounded-2xl max-w-lg w-full shadow-2xl border border-slate-200 overflow-hidden">
+      <div class="px-5 py-4 border-b border-slate-100 flex items-center justify-between bg-slate-50">
+        <div class="flex items-center gap-2">
+          <div class="w-8 h-8 rounded-lg bg-blue-100 text-blue-700 flex items-center justify-center">
+            <i data-lucide="key-round" class="w-4 h-4"></i>
+          </div>
+          <div>
+            <h3 class="text-sm font-bold text-slate-900">Google Calendar API 연동 설정</h3>
+            <p class="text-[11px] text-slate-500">무료 OAuth 클라이언트 ID를 한 번만 저장하면 자동 연동됩니다</p>
+          </div>
+        </div>
+        <button id="btnCloseGcalSetup" type="button" class="p-1.5 rounded-lg text-slate-400 hover:bg-slate-200/60 hover:text-slate-700 transition">
+          <i data-lucide="x" class="w-4 h-4"></i>
+        </button>
+      </div>
+
+      <div class="p-5 space-y-4 text-xs">
+        <div class="p-3.5 rounded-xl bg-slate-50 border border-slate-200 space-y-1.5 leading-relaxed text-slate-700">
+          <div class="font-bold text-slate-900">3단계 무료 발급 방법 (최초 1회)</div>
+          <p>1. <a href="https://console.cloud.google.com/apis/library/calendar-json.googleapis.com" target="_blank" rel="noopener noreferrer" class="text-blue-600 underline font-semibold">Google Cloud Console</a>에서 새 프로젝트 생성 후 <strong>Google Calendar API</strong>를 <strong>사용(Enable)</strong>합니다.</p>
+          <p>2. <strong>OAuth 동의 화면</strong>에서 테스트 사용자에 본인 Gmail을 추가하고, <strong>사용자 인증 정보 → OAuth 클라이언트 ID(웹 애플리케이션)</strong>를 만듭니다.</p>
+          <p>3. <strong>승인된 자바스크립트 원본</strong>에 아래 주소를 추가한 뒤, 발급된 클라이언트 ID를 아래에 붙여넣으세요.</p>
+          <div class="flex items-center gap-2 pt-1">
+            <code id="gcalOriginDisplay" class="flex-1 px-2.5 py-1.5 rounded-lg bg-white border border-slate-200 font-mono text-[11px] text-slate-800 truncate"></code>
+            <button id="btnCopyGcalOrigin" type="button" class="px-2.5 py-1.5 rounded-lg bg-slate-800 hover:bg-slate-900 text-white font-semibold shrink-0">복사</button>
+          </div>
+        </div>
+
+        <div>
+          <label for="inputGcalClientId" class="block font-semibold text-slate-700 mb-1">Google OAuth Client ID *</label>
+          <input id="inputGcalClientId" type="text" placeholder="1234567890-xxxxxxxx.apps.googleusercontent.com" class="w-full px-3 py-2 rounded-xl border border-slate-200 font-mono text-xs focus:outline-none focus:ring-2 focus:ring-blue-500/30 focus:border-blue-600" />
+        </div>
+
+        <div class="flex justify-end gap-2 pt-1">
+          <button id="btnCancelGcalSetup" type="button" class="px-3.5 py-2 rounded-xl border border-slate-200 text-slate-600 font-semibold hover:bg-slate-50">닫기</button>
+          <button id="btnSaveGcalClientId" type="button" class="px-4 py-2 rounded-xl bg-blue-600 hover:bg-blue-700 text-white font-semibold shadow-xs">저장하고 연결하기</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
   <!-- Toast Container -->
   <div id="toastContainer" class="fixed bottom-5 right-5 z-50 flex flex-col gap-2 pointer-events-none"></div>
 
@@ -557,6 +685,7 @@
       const STORAGE_KEY_CUSTOM = 'contesthub_custom_v1';
       const STORAGE_KEY_ANNOUNCE = 'contesthub_announce_overrides_v1';
       const STORAGE_KEY_IMPORTED = 'contesthub_imported_v1';
+      const STORAGE_KEY_GCAL_CID = 'contesthub_gcal_client_id_v1';
 
       const CATEGORIES = ['전체', 'IT/AI/공학', '창업/스타트업', '기획/아이디어', '디자인/예술', '영상/콘텐츠', '문학/콘텐츠'];
       const INTEREST_TAGS = ['AI·에이전트', 'SW·개발', '메이커·하드웨어', '기술창업', '제품·컨셉디자인'];
@@ -810,7 +939,13 @@
         joinedIds: new Set(),
         announceOverrides: {},
         activeCalendarContestId: null,
-        activeDetailContestId: null
+        activeDetailContestId: null,
+        calYear: Number(TODAY_STR.split('-')[0]),
+        calMonth: Number(TODAY_STR.split('-')[1]) - 1, // 0-indexed
+        calScope: 'all', // 'all' | 'joined'
+        gcalClientId: '',
+        gcalAccessToken: '',
+        gcalEvents: []
       };
 
       let categoryChartInstance = null;
@@ -1240,6 +1375,139 @@
         if (window.lucide) window.lucide.createIcons();
       }
 
+      function renderMonthlyCalendar() {
+        const grid = document.getElementById('monthlyCalendarGrid');
+        const titleEl = document.getElementById('calMonthTitle');
+        if (!grid || !titleEl) return;
+
+        const year = state.calYear;
+        const month = state.calMonth;
+        titleEl.textContent = year + '년 ' + (month + 1) + '월';
+
+        const btnAll = document.getElementById('btnCalScopeAll');
+        const btnJoined = document.getElementById('btnCalScopeJoined');
+        if (btnAll && btnJoined) {
+          const activeCls = 'px-2.5 py-1.5 rounded-md bg-white text-slate-900 shadow-xs transition';
+          const inactiveCls = 'px-2.5 py-1.5 rounded-md text-slate-600 hover:text-slate-900 transition';
+          btnAll.className = state.calScope === 'all' ? activeCls : inactiveCls;
+          btnJoined.className = state.calScope === 'joined' ? activeCls : inactiveCls;
+        }
+
+        // Build event map keyed by YYYY-MM-DD
+        const eventsByDate = {};
+        function pushEv(dateStr, ev) {
+          if (!dateStr) return;
+          if (!eventsByDate[dateStr]) eventsByDate[dateStr] = [];
+          eventsByDate[dateStr].push(ev);
+        }
+
+        // Include fetched personal Google Calendar events
+        (state.gcalEvents || []).forEach(gev => {
+          const startRaw = (gev.start && (gev.start.date || gev.start.dateTime)) || '';
+          const dateKey = startRaw.slice(0, 10);
+          if (dateKey) {
+            pushEv(dateKey, {
+              id: gev.id || '',
+              kind: 'gcal_personal',
+              label: '[G] ' + (gev.summary || '(제목 없음)'),
+              link: gev.htmlLink || 'https://calendar.google.com'
+            });
+          }
+        });
+
+        state.contests.forEach(c => {
+          const isJoined = state.joinedIds.has(c.id);
+          if (state.calScope === 'joined' && !isJoined) return;
+
+          if (isJoined) {
+            pushEv(c.deadline, { id: c.id, kind: 'joined_deadline', label: '[마감] ' + c.title });
+            const ann = getEffectiveAnnounceDate(c);
+            if (ann) {
+              pushEv(ann, { id: c.id, kind: 'joined_announce', label: '[발표] ' + c.title });
+            }
+          } else {
+            pushEv(c.deadline, { id: c.id, kind: 'other_deadline', label: c.title });
+          }
+        });
+
+        const firstDay = new Date(year, month, 1);
+        const startWeekday = firstDay.getDay();
+        const daysInMonth = new Date(year, month + 1, 0).getDate();
+        const prevMonthDays = new Date(year, month, 0).getDate();
+        const totalCells = Math.ceil((startWeekday + daysInMonth) / 7) * 7;
+
+        const cells = [];
+        for (let i = 0; i < totalCells; i++) {
+          let cellYear = year;
+          let cellMonth = month;
+          let dayNum;
+          let isCurrentMonth = true;
+
+          if (i < startWeekday) {
+            isCurrentMonth = false;
+            dayNum = prevMonthDays - startWeekday + i + 1;
+            cellMonth = month - 1;
+            if (cellMonth < 0) { cellMonth = 11; cellYear--; }
+          } else if (i >= startWeekday + daysInMonth) {
+            isCurrentMonth = false;
+            dayNum = i - (startWeekday + daysInMonth) + 1;
+            cellMonth = month + 1;
+            if (cellMonth > 11) { cellMonth = 0; cellYear++; }
+          } else {
+            dayNum = i - startWeekday + 1;
+          }
+
+          const dateKey = cellYear + '-' + String(cellMonth + 1).padStart(2, '0') + '-' + String(dayNum).padStart(2, '0');
+          const isToday = dateKey === TODAY_STR;
+          const dow = i % 7;
+          const evs = eventsByDate[dateKey] || [];
+
+          const dayTextCls = isToday
+            ? 'w-6 h-6 rounded-full ku-gradient text-white font-bold flex items-center justify-center'
+            : !isCurrentMonth
+              ? 'text-slate-300 font-medium'
+              : dow === 0
+                ? 'text-rose-500 font-semibold'
+                : dow === 6
+                  ? 'text-blue-600 font-semibold'
+                  : 'text-slate-700 font-semibold';
+
+          const visibleEvs = evs.slice(0, 3);
+          const extraCount = evs.length - visibleEvs.length;
+
+          const evHtml = visibleEvs.map(ev => {
+            if (ev.kind === 'gcal_personal') {
+              return `<a href="${ev.link}" target="_blank" rel="noopener noreferrer" title="${ev.label.replace(/"/g, '&quot;')}" class="block w-full text-left truncate px-1.5 py-0.5 rounded-md text-[10px] sm:text-[11px] leading-tight transition bg-blue-500 hover:bg-blue-600 text-white font-semibold">${ev.label}</a>`;
+            }
+            const pillCls = ev.kind === 'joined_deadline'
+              ? 'bg-rose-500 hover:bg-rose-600 text-white font-semibold'
+              : ev.kind === 'joined_announce'
+                ? 'bg-indigo-600 hover:bg-indigo-700 text-white font-semibold'
+                : 'bg-emerald-50 hover:bg-emerald-100 text-emerald-900 border border-emerald-200/80 font-medium';
+            const actionName = ev.kind === 'other_deadline' ? 'detail' : 'openCalModal';
+            return `<button type="button" data-action="${actionName}" data-id="${ev.id}" title="${ev.label.replace(/"/g, '&quot;')}" class="w-full text-left truncate px-1.5 py-0.5 rounded-md text-[10px] sm:text-[11px] leading-tight transition ${pillCls}">${ev.label}</button>`;
+          }).join('');
+
+          const moreHtml = extraCount > 0
+            ? `<div class="text-[10px] font-semibold text-slate-500 px-1">+${extraCount}건 더보기</div>`
+            : '';
+
+          cells.push(`
+            <div class="min-h-[84px] sm:min-h-[104px] p-1.5 flex flex-col gap-1 ${isCurrentMonth ? 'bg-white' : 'bg-slate-50/50'}">
+              <div class="flex items-center justify-between">
+                <span class="text-[11px] ${dayTextCls}">${dayNum}</span>
+              </div>
+              <div class="flex flex-col gap-1 overflow-hidden">
+                ${evHtml}
+                ${moreHtml}
+              </div>
+            </div>
+          `);
+        }
+
+        grid.innerHTML = cells.join('');
+      }
+
       function renderMySchedule() {
         const container = document.getElementById('myScheduleList');
         const joinedContests = state.contests
@@ -1513,6 +1781,7 @@
         renderTopRecommendations();
         renderCategoryTabs();
         renderContestGrid();
+        renderMonthlyCalendar();
         renderMySchedule();
         renderCharts();
         if (window.lucide) window.lucide.createIcons();
@@ -1524,6 +1793,35 @@
         document.getElementById('tabMainRecommend').addEventListener('click', () => switchMainView('recommend'));
         document.getElementById('tabMainCalendar').addEventListener('click', () => switchMainView('calendar'));
         document.getElementById('btnViewMySchedule').addEventListener('click', () => switchMainView('calendar'));
+
+        // Monthly calendar controls
+        document.getElementById('btnCalPrevMonth').addEventListener('click', () => {
+          state.calMonth--;
+          if (state.calMonth < 0) { state.calMonth = 11; state.calYear--; }
+          renderMonthlyCalendar();
+          if (state.gcalAccessToken) fetchGoogleCalendarMonthEvents();
+        });
+        document.getElementById('btnCalNextMonth').addEventListener('click', () => {
+          state.calMonth++;
+          if (state.calMonth > 11) { state.calMonth = 0; state.calYear++; }
+          renderMonthlyCalendar();
+          if (state.gcalAccessToken) fetchGoogleCalendarMonthEvents();
+        });
+        document.getElementById('btnCalToday').addEventListener('click', () => {
+          const parts = TODAY_STR.split('-').map(Number);
+          state.calYear = parts[0];
+          state.calMonth = parts[1] - 1;
+          renderMonthlyCalendar();
+          if (state.gcalAccessToken) fetchGoogleCalendarMonthEvents();
+        });
+        document.getElementById('btnCalScopeAll').addEventListener('click', () => {
+          state.calScope = 'all';
+          renderMonthlyCalendar();
+        });
+        document.getElementById('btnCalScopeJoined').addEventListener('click', () => {
+          state.calScope = 'joined';
+          renderMonthlyCalendar();
+        });
 
         // Interest tag toggle
         document.getElementById('interestTagContainer').addEventListener('click', e => {
@@ -1883,11 +2181,277 @@
         }
       }
 
+      let gisScriptPromise = null;
+      function loadGisScript() {
+        if (window.google && window.google.accounts && window.google.accounts.oauth2) {
+          return Promise.resolve();
+        }
+        if (gisScriptPromise) return gisScriptPromise;
+        gisScriptPromise = new Promise((resolve, reject) => {
+          const s = document.createElement('script');
+          s.src = 'https://accounts.google.com/gsi/client';
+          s.async = true;
+          s.defer = true;
+          s.onload = () => resolve();
+          s.onerror = () => reject(new Error('Google 로그인 SDK를 불러오지 못했습니다.'));
+          document.head.appendChild(s);
+        });
+        return gisScriptPromise;
+      }
+
+      function updateGcalUI() {
+        const badge = document.getElementById('gcalStatusBadge');
+        const desc = document.getElementById('gcalStatusDesc');
+        const btnConnectText = document.getElementById('btnGcalConnectText');
+        const btnSyncAll = document.getElementById('btnGcalSyncAll');
+        const btnDisconnect = document.getElementById('btnGcalDisconnect');
+        if (!badge) return;
+
+        if (state.gcalAccessToken) {
+          badge.textContent = '연결됨 ✓';
+          badge.className = 'px-2 py-0.5 rounded-full text-[11px] font-bold bg-emerald-100 text-emerald-800';
+          desc.textContent = '내 구글 캘린더 일정(' + state.gcalEvents.length + '건)이 아래 달력에 표시되며, 참가 공고를 알림 포함 바로 등록할 수 있습니다.';
+          btnConnectText.textContent = '일정 새로고침';
+          btnSyncAll.classList.remove('hidden');
+          btnDisconnect.classList.remove('hidden');
+        } else {
+          badge.textContent = state.gcalClientId ? '준비됨 (로그인 필요)' : '미연결';
+          badge.className = 'px-2 py-0.5 rounded-full text-[11px] font-bold bg-slate-100 text-slate-600';
+          desc.textContent = 'Google 계정으로 연결하면 내 구글 캘린더 일정을 달력에 함께 띄우고, 참가 공고를 알림까지 원클릭 자동 등록할 수 있습니다.';
+          btnConnectText.textContent = 'Google 캘린더 연결';
+          btnSyncAll.classList.add('hidden');
+          btnDisconnect.classList.add('hidden');
+        }
+      }
+
+      async function fetchGoogleCalendarMonthEvents() {
+        if (!state.gcalAccessToken) return;
+        const start = new Date(state.calYear, state.calMonth, 1);
+        const end = new Date(state.calYear, state.calMonth + 1, 1);
+        const url = 'https://www.googleapis.com/calendar/v3/calendars/primary/events?' + new URLSearchParams({
+          timeMin: start.toISOString(),
+          timeMax: end.toISOString(),
+          singleEvents: 'true',
+          orderBy: 'startTime',
+          maxResults: '100'
+        }).toString();
+
+        try {
+          const resp = await fetch(url, {
+            headers: { Authorization: 'Bearer ' + state.gcalAccessToken }
+          });
+          if (resp.status === 401) {
+            state.gcalAccessToken = '';
+            state.gcalEvents = [];
+            updateGcalUI();
+            showToast('Google 로그인 세션이 만료되었습니다. 다시 연결해 주세요.', 'info');
+            return;
+          }
+          if (!resp.ok) throw new Error('HTTP ' + resp.status);
+          const data = await resp.json();
+          state.gcalEvents = Array.isArray(data.items) ? data.items : [];
+          updateGcalUI();
+          renderMonthlyCalendar();
+        } catch (err) {
+          showToast('구글 캘린더 일정을 불러오지 못했습니다.', 'info');
+        }
+      }
+
+      async function createGoogleCalendarEvent(summary, dateStr, description, alarmDays) {
+        const d = parseDate(dateStr);
+        const next = new Date(d.getFullYear(), d.getMonth(), d.getDate() + 1);
+        const fmt = dt => dt.getFullYear() + '-' + String(dt.getMonth() + 1).padStart(2, '0') + '-' + String(dt.getDate()).padStart(2, '0');
+        const overrides = (alarmDays && alarmDays.length ? alarmDays : [3, 1, 0]).map(days => ({
+          method: 'popup',
+          minutes: days === 0 ? 15 : days * 24 * 60
+        }));
+
+        const body = {
+          summary,
+          description,
+          start: { date: fmt(d) },
+          end: { date: fmt(next) },
+          reminders: { useDefault: false, overrides }
+        };
+
+        try {
+          const resp = await fetch('https://www.googleapis.com/calendar/v3/calendars/primary/events', {
+            method: 'POST',
+            headers: {
+              Authorization: 'Bearer ' + state.gcalAccessToken,
+              'Content-Type': 'application/json'
+            },
+            body: JSON.stringify(body)
+          });
+          if (!resp.ok) throw new Error('HTTP ' + resp.status);
+          return await resp.json();
+        } catch (err) {
+          throw err;
+        }
+      }
+
+      async function pushContestToGoogleCalendar(contest, alarmDays) {
+        if (!state.gcalAccessToken) {
+          showToast('먼저 상단에서 Google 캘린더를 연결해 주세요.', 'info');
+          openGcalSetupOrConnect();
+          return false;
+        }
+        const desc = '주최: ' + contest.organizer + '\n출처: ' + contest.source + '\n상금/혜택: ' + contest.prizeText + '\n공고 링크: ' + contest.url;
+        try {
+          await createGoogleCalendarEvent('[공모전 마감] ' + contest.title, contest.deadline, '접수 마감일\n' + desc, alarmDays);
+          const ann = getEffectiveAnnounceDate(contest);
+          if (ann) {
+            await createGoogleCalendarEvent('[공모전 발표] ' + contest.title, ann, '결과 발표일\n' + desc, alarmDays);
+          }
+          await fetchGoogleCalendarMonthEvents();
+          showToast('구글 캘린더에 ' + (ann ? '마감일·발표일' : '마감일') + ' 일정과 알림이 자동 등록되었습니다!', 'success');
+          return true;
+        } catch (err) {
+          showToast('구글 캘린더 등록 중 오류가 발생했습니다. 연결 상태를 확인해 주세요.', 'info');
+          return false;
+        }
+      }
+
+      async function connectGoogleCalendar() {
+        if (!state.gcalClientId) {
+          openGcalSetupModal();
+          return;
+        }
+        try {
+          await loadGisScript();
+          const tokenClient = window.google.accounts.oauth2.initTokenClient({
+            client_id: state.gcalClientId,
+            scope: 'https://www.googleapis.com/auth/calendar.events',
+            callback: async tokenResp => {
+              if (tokenResp && tokenResp.access_token) {
+                state.gcalAccessToken = tokenResp.access_token;
+                updateGcalUI();
+                showToast('Google 캘린더가 연결되었습니다!', 'success');
+                await fetchGoogleCalendarMonthEvents();
+              }
+            }
+          });
+          tokenClient.requestAccessToken({ prompt: state.gcalAccessToken ? '' : 'consent' });
+        } catch (err) {
+          showToast('Google 로그인을 시작할 수 없습니다. GitHub Pages 주소에서 Client ID를 확인해 주세요.', 'info');
+        }
+      }
+
+      function openGcalSetupModal() {
+        const originEl = document.getElementById('gcalOriginDisplay');
+        if (originEl) {
+          const origin = window.location.origin && window.location.origin !== 'null'
+            ? window.location.origin
+            : 'https://<내GitHub아이디>.github.io';
+          originEl.textContent = origin;
+        }
+        document.getElementById('inputGcalClientId').value = state.gcalClientId || '';
+        const modal = document.getElementById('gcalSetupModal');
+        modal.classList.remove('hidden');
+        modal.classList.add('flex');
+        if (window.lucide) window.lucide.createIcons();
+      }
+
+      function closeGcalSetupModal() {
+        const modal = document.getElementById('gcalSetupModal');
+        modal.classList.add('hidden');
+        modal.classList.remove('flex');
+      }
+
+      function openGcalSetupOrConnect() {
+        if (state.gcalClientId) connectGoogleCalendar();
+        else openGcalSetupModal();
+      }
+
+      function bindGcalEvents() {
+        try {
+          state.gcalClientId = localStorage.getItem(STORAGE_KEY_GCAL_CID) || '';
+        } catch (e) {}
+        updateGcalUI();
+
+        document.getElementById('btnOpenGcalSetup').addEventListener('click', openGcalSetupModal);
+        document.getElementById('btnCloseGcalSetup').addEventListener('click', closeGcalSetupModal);
+        document.getElementById('btnCancelGcalSetup').addEventListener('click', closeGcalSetupModal);
+        document.getElementById('gcalSetupModal').addEventListener('click', e => {
+          if (e.target.id === 'gcalSetupModal') closeGcalSetupModal();
+        });
+
+        document.getElementById('btnCopyGcalOrigin').addEventListener('click', () => {
+          const text = document.getElementById('gcalOriginDisplay').textContent || '';
+          if (navigator.clipboard && navigator.clipboard.writeText) {
+            navigator.clipboard.writeText(text).then(() => showToast('주소가 복사되었습니다.', 'success')).catch(() => {});
+          } else {
+            const ta = document.createElement('textarea');
+            ta.value = text;
+            document.body.appendChild(ta);
+            ta.select();
+            document.execCommand('copy');
+            document.body.removeChild(ta);
+            showToast('주소가 복사되었습니다.', 'success');
+          }
+        });
+
+        document.getElementById('btnSaveGcalClientId').addEventListener('click', () => {
+          const cid = document.getElementById('inputGcalClientId').value.trim();
+          if (!cid) {
+            showToast('OAuth Client ID를 입력해 주세요.', 'info');
+            return;
+          }
+          state.gcalClientId = cid;
+          try { localStorage.setItem(STORAGE_KEY_GCAL_CID, cid); } catch (e) {}
+          closeGcalSetupModal();
+          updateGcalUI();
+          connectGoogleCalendar();
+        });
+
+        document.getElementById('btnGcalConnect').addEventListener('click', () => {
+          if (state.gcalAccessToken) {
+            fetchGoogleCalendarMonthEvents();
+            showToast('구글 캘린더 일정을 새로고침했습니다.', 'success');
+          } else {
+            openGcalSetupOrConnect();
+          }
+        });
+
+        document.getElementById('btnGcalDisconnect').addEventListener('click', () => {
+          state.gcalAccessToken = '';
+          state.gcalEvents = [];
+          updateGcalUI();
+          renderMonthlyCalendar();
+          showToast('Google 캘린더 연결이 해제되었습니다.', 'info');
+        });
+
+        document.getElementById('btnGcalSyncAll').addEventListener('click', async () => {
+          const joined = state.contests.filter(c => state.joinedIds.has(c.id));
+          if (joined.length === 0) {
+            showToast('먼저 참가할 공모전을 선택해 주세요.', 'info');
+            return;
+          }
+          let okCount = 0;
+          for (const c of joined) {
+            const ok = await pushContestToGoogleCalendar(c, [7, 3, 1, 0]);
+            if (ok) okCount++;
+          }
+          if (okCount > 0) {
+            showToast('총 ' + okCount + '개 참가 공고가 구글 캘린더에 등록되었습니다!', 'success');
+          }
+        });
+
+        document.getElementById('btnGcalApiDirectPush').addEventListener('click', async () => {
+          const contest = state.contests.find(c => c.id === state.activeCalendarContestId);
+          if (!contest) return;
+          const checkedDays = [...document.querySelectorAll('.cal-alarm-chk:checked')].map(el => Number(el.value));
+          const ok = await pushContestToGoogleCalendar(contest, checkedDays);
+          if (ok) closeCalendarModal();
+        });
+      }
+
       // Initialize
       loadState();
       loadPreloadedIfPresent();
       refreshSourceFilterOptions();
       bindImportEvents();
+      bindGcalEvents();
       bindEvents();
       renderAll();
     })();
