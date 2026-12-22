@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22 22:25",
+  "updated_at": "2026-12-22 23:07",
   "total": 204,
   "contests": [
     {
@@ -2854,8 +2854,26 @@
       "reason": "전자공학·임베디드·AI·SW 핵심 분야와 직결되어 건국대 전자공학부 2학년 전공 포트폴리오로 강력 추천합니다."
     },
     {
-      "id": "ck-f18384bc1a",
-      "title": "6. 면접왕이형과 함께하는 반도체 X AI 8일 단기 집중과정 참여자 모집",
+      "id": "ck-fb0438ddac",
+      "title": "6. [에피소든] 대학생 글로벌 영어 멘토 3기 모집",
+      "source": "콘테스트코리아",
+      "organizer": "콘테스트코리아 공고 확인",
+      "category": "문학/콘텐츠",
+      "startDate": "2026-12-22",
+      "deadline": "2027-01-21",
+      "announcementDate": "",
+      "announcementNote": "주최측 공고 확인",
+      "target": "대학생 및 일반인",
+      "prizeText": "콘테스트코리아 공고 참조",
+      "prizeValue": 0,
+      "url": "https://www.contestkorea.com/sub/view.php?int_gbn=2&Txt_bcode=040410001&str_no=202612170018",
+      "tags": [],
+      "baseScore": 48,
+      "reason": "다양한 분야의 대외활동 경험을 넓히고 싶을 때 참고할 수 있는 공고입니다."
+    },
+    {
+      "id": "ck-764a61d28a",
+      "title": "7. 면접왕이형과 함께하는 반도체 X AI 8일 단기 집중과정 참여자 모집",
       "source": "콘테스트코리아",
       "organizer": "콘테스트코리아 공고 확인",
       "category": "IT/AI/공학",
@@ -2873,24 +2891,6 @@
       ],
       "baseScore": 94,
       "reason": "전자공학·임베디드·AI·SW 핵심 분야와 직결되어 건국대 전자공학부 2학년 전공 포트폴리오로 강력 추천합니다."
-    },
-    {
-      "id": "ck-81d9849ada",
-      "title": "7. [에피소든] 대학생 글로벌 영어 멘토 3기 모집",
-      "source": "콘테스트코리아",
-      "organizer": "콘테스트코리아 공고 확인",
-      "category": "문학/콘텐츠",
-      "startDate": "2026-12-22",
-      "deadline": "2027-01-21",
-      "announcementDate": "",
-      "announcementNote": "주최측 공고 확인",
-      "target": "대학생 및 일반인",
-      "prizeText": "콘테스트코리아 공고 참조",
-      "prizeValue": 0,
-      "url": "https://www.contestkorea.com/sub/view.php?int_gbn=2&Txt_bcode=040410001&str_no=202612170018",
-      "tags": [],
-      "baseScore": 48,
-      "reason": "다양한 분야의 대외활동 경험을 넓히고 싶을 때 참고할 수 있는 공고입니다."
     },
     {
       "id": "ck-e8be194ac8",
@@ -2911,26 +2911,8 @@
       "reason": "다양한 분야의 대외활동 경험을 넓히고 싶을 때 참고할 수 있는 공고입니다."
     },
     {
-      "id": "ck-29230d1ae2",
-      "title": "9. 이지앤프리 공식 서포터즈, 이프단 11기 모집",
-      "source": "콘테스트코리아",
-      "organizer": "콘테스트코리아 공고 확인",
-      "category": "대외활동/서포터즈",
-      "startDate": "2026-12-22",
-      "deadline": "2027-01-21",
-      "announcementDate": "",
-      "announcementNote": "주최측 공고 확인",
-      "target": "대학생 및 일반인",
-      "prizeText": "콘테스트코리아 공고 참조",
-      "prizeValue": 0,
-      "url": "https://www.contestkorea.com/sub/view.php?int_gbn=2&Txt_bcode=040110001&str_no=202612100024",
-      "tags": [],
-      "baseScore": 45,
-      "reason": "다양한 분야의 대외활동 경험을 넓히고 싶을 때 참고할 수 있는 공고입니다."
-    },
-    {
-      "id": "ck-d4e3097df3",
-      "title": "10. [사야컴퍼니] <우피치미술관 특별전> 서포터즈 모집",
+      "id": "ck-e4a885b97c",
+      "title": "9. [사야컴퍼니] <우피치미술관 특별전> 서포터즈 모집",
       "source": "콘테스트코리아",
       "organizer": "콘테스트코리아 공고 확인",
       "category": "디자인/예술",
@@ -2946,6 +2928,24 @@
         "제품·컨셉디자인"
       ],
       "baseScore": 70,
+      "reason": "다양한 분야의 대외활동 경험을 넓히고 싶을 때 참고할 수 있는 공고입니다."
+    },
+    {
+      "id": "ck-c40e27c85a",
+      "title": "10. 이지앤프리 공식 서포터즈, 이프단 11기 모집",
+      "source": "콘테스트코리아",
+      "organizer": "콘테스트코리아 공고 확인",
+      "category": "대외활동/서포터즈",
+      "startDate": "2026-12-22",
+      "deadline": "2027-01-21",
+      "announcementDate": "",
+      "announcementNote": "주최측 공고 확인",
+      "target": "대학생 및 일반인",
+      "prizeText": "콘테스트코리아 공고 참조",
+      "prizeValue": 0,
+      "url": "https://www.contestkorea.com/sub/view.php?int_gbn=2&Txt_bcode=040110001&str_no=202612100024",
+      "tags": [],
+      "baseScore": 45,
       "reason": "다양한 분야의 대외활동 경험을 넓히고 싶을 때 참고할 수 있는 공고입니다."
     },
     {
