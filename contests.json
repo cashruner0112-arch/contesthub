@@ -1,7 +1,27 @@
 {
-  "updated_at": "2026-12-30 09:47",
-  "total": 219,
+  "updated_at": "2026-12-30 18:42",
+  "total": 218,
   "contests": [
+    {
+      "id": "we-cd996c0e55",
+      "title": "제5회 한국여성작가 회화공모전 & K-WOMEN IN PARIS",
+      "source": "위비티",
+      "organizer": "여성신문 / (사)여성문화네트워크",
+      "category": "IT/AI/공학",
+      "startDate": "2026-12-30",
+      "deadline": "2026-12-30",
+      "announcementDate": "",
+      "announcementNote": "주최측 공고 확인",
+      "target": "대학생 및 일반인",
+      "prizeText": "위비티 공고 참조",
+      "prizeValue": 0,
+      "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=26&gbn=view&gp=3&ix=111880",
+      "tags": [
+        "AI·에이전트"
+      ],
+      "baseScore": 90,
+      "reason": "전자공학·임베디드·AI·SW 핵심 분야와 직결되어 건국대 전자공학부 2학년 전공 포트폴리오로 강력 추천합니다."
+    },
     {
       "id": "ck-bc9fd2ccf9",
       "title": "미술•디자인•웹툰 파워그래핀동전패치 단상자 디자인 공모전",
@@ -25,10 +45,10 @@
       "reason": "전자공학·임베디드·AI·SW 핵심 분야와 직결되어 건국대 전자공학부 2학년 전공 포트폴리오로 강력 추천합니다."
     },
     {
-      "id": "we-cd996c0e55",
-      "title": "제5회 한국여성작가 회화공모전 & K-WOMEN IN PARIS",
+      "id": "we-848c9e8f4f",
+      "title": "창업천재를 찾습니다. 3억원의 주인공이 되세요",
       "source": "위비티",
-      "organizer": "여성신문 / (사)여성문화네트워크",
+      "organizer": "창업천재단 주식회사",
       "category": "IT/AI/공학",
       "startDate": "2026-12-30",
       "deadline": "2026-12-31",
@@ -37,12 +57,216 @@
       "target": "대학생 및 일반인",
       "prizeText": "위비티 공고 참조",
       "prizeValue": 0,
-      "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=26&gbn=view&gp=3&ix=111880",
+      "url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=view&gp=1&ix=112588",
+      "tags": [
+        "AI·에이전트",
+        "기술창업"
+      ],
+      "baseScore": 90,
+      "reason": "전자공학·임베디드·AI·SW 핵심 분야와 직결되어 건국대 전자공학부 2학년 전공 포트폴리오로 강력 추천합니다."
+    },
+    {
+      "id": "we-2a64f1b7ed",
+      "title": "[국립경국대학교 글로컬대학추진단] 2027 AI 활용 융합인문 연구캠프 참가자 모집",
+      "source": "위비티",
+      "organizer": "국립경국대학교",
+      "category": "IT/AI/공학",
+      "startDate": "2026-12-30",
+      "deadline": "2026-12-31",
+      "announcementDate": "",
+      "announcementNote": "주최측 공고 확인",
+      "target": "대학생 및 일반인",
+      "prizeText": "위비티 공고 참조",
+      "prizeValue": 0,
+      "url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=view&gp=3&ix=113125",
       "tags": [
         "AI·에이전트"
       ],
       "baseScore": 90,
       "reason": "전자공학·임베디드·AI·SW 핵심 분야와 직결되어 건국대 전자공학부 2학년 전공 포트폴리오로 강력 추천합니다."
+    },
+    {
+      "id": "we-fe7ed88cef",
+      "title": "2026 AI 플레이 콘텐츠 제작 공모전",
+      "source": "위비티",
+      "organizer": "중앙대학교",
+      "category": "IT/AI/공학",
+      "startDate": "2026-12-30",
+      "deadline": "2026-12-31",
+      "announcementDate": "",
+      "announcementNote": "주최측 공고 확인",
+      "target": "대학생 및 일반인",
+      "prizeText": "위비티 공고 참조",
+      "prizeValue": 0,
+      "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=20&gbn=view&gp=1&ix=111800",
+      "tags": [
+        "AI·에이전트"
+      ],
+      "baseScore": 90,
+      "reason": "전자공학·임베디드·AI·SW 핵심 분야와 직결되어 건국대 전자공학부 2학년 전공 포트폴리오로 강력 추천합니다."
+    },
+    {
+      "id": "we-e61427edff",
+      "title": "스마트플레이 로블록스 윈터 잼 (로블록스 게임 개발 공모전)",
+      "source": "위비티",
+      "organizer": "스마트플레이",
+      "category": "IT/AI/공학",
+      "startDate": "2026-12-30",
+      "deadline": "2026-12-31",
+      "announcementDate": "",
+      "announcementNote": "주최측 공고 확인",
+      "target": "대학생 및 일반인",
+      "prizeText": "위비티 공고 참조",
+      "prizeValue": 0,
+      "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=21&gbn=view&gp=1&ix=113113",
+      "tags": [
+        "AI·에이전트",
+        "SW·개발"
+      ],
+      "baseScore": 90,
+      "reason": "전자공학·임베디드·AI·SW 핵심 분야와 직결되어 건국대 전자공학부 2학년 전공 포트폴리오로 강력 추천합니다."
+    },
+    {
+      "id": "we-932580ae31",
+      "title": "AI 온이음 DREAM 챌린지 - AI 경진대회",
+      "source": "위비티",
+      "organizer": "교육부, 한국장학재단",
+      "category": "IT/AI/공학",
+      "startDate": "2026-12-30",
+      "deadline": "2026-12-31",
+      "announcementDate": "",
+      "announcementNote": "주최측 공고 확인",
+      "target": "대학생 및 일반인",
+      "prizeText": "위비티 공고 참조",
+      "prizeValue": 0,
+      "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=21&gbn=view&gp=1&ix=112818",
+      "tags": [
+        "AI·에이전트"
+      ],
+      "baseScore": 90,
+      "reason": "전자공학·임베디드·AI·SW 핵심 분야와 직결되어 건국대 전자공학부 2학년 전공 포트폴리오로 강력 추천합니다."
+    },
+    {
+      "id": "we-80b2bfbc51",
+      "title": "예원예술대학교 2026 인권 공모전",
+      "source": "위비티",
+      "organizer": "예원예술대학교",
+      "category": "창업/스타트업",
+      "startDate": "2026-12-30",
+      "deadline": "2026-12-31",
+      "announcementDate": "",
+      "announcementNote": "주최측 공고 확인",
+      "target": "대학생 및 일반인",
+      "prizeText": "위비티 공고 참조",
+      "prizeValue": 0,
+      "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=26&gbn=view&gp=3&ix=112906",
+      "tags": [
+        "기술창업"
+      ],
+      "baseScore": 79,
+      "reason": "전공 역량을 실전 프로젝트나 융합 팀 활동으로 확장하기 좋은 공모전입니다."
+    },
+    {
+      "id": "we-ce5a10a752",
+      "title": "2027 빛의소리 영아티스트 오디션 장학생 모집",
+      "source": "위비티",
+      "organizer": "사회복지법인 함께걷는아이들",
+      "category": "창업/스타트업",
+      "startDate": "2026-12-30",
+      "deadline": "2026-12-31",
+      "announcementDate": "",
+      "announcementNote": "주최측 공고 확인",
+      "target": "대학생 및 일반인",
+      "prizeText": "위비티 공고 참조",
+      "prizeValue": 0,
+      "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=26&gbn=view&gp=3&ix=112713",
+      "tags": [
+        "기술창업"
+      ],
+      "baseScore": 79,
+      "reason": "전공 역량을 실전 프로젝트나 융합 팀 활동으로 확장하기 좋은 공모전입니다."
+    },
+    {
+      "id": "we-6df08522b3",
+      "title": "통합 진에어 항공기 디자인 & 음원 공모전",
+      "source": "위비티",
+      "organizer": "진에어",
+      "category": "창업/스타트업",
+      "startDate": "2026-12-30",
+      "deadline": "2026-12-31",
+      "announcementDate": "",
+      "announcementNote": "주최측 공고 확인",
+      "target": "대학생 및 일반인",
+      "prizeText": "위비티 공고 참조",
+      "prizeValue": 0,
+      "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=26&gbn=view&gp=3&ix=112692",
+      "tags": [
+        "기술창업",
+        "제품·컨셉디자인"
+      ],
+      "baseScore": 79,
+      "reason": "전공 역량을 실전 프로젝트나 융합 팀 활동으로 확장하기 좋은 공모전입니다."
+    },
+    {
+      "id": "we-1c40bca308",
+      "title": "제2회 어린이 킥보드&자전거 안전 그림그리기 대회",
+      "source": "위비티",
+      "organizer": "주식회사 아른",
+      "category": "창업/스타트업",
+      "startDate": "2026-12-30",
+      "deadline": "2026-12-31",
+      "announcementDate": "",
+      "announcementNote": "주최측 공고 확인",
+      "target": "대학생 및 일반인",
+      "prizeText": "위비티 공고 참조",
+      "prizeValue": 0,
+      "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=26&gbn=view&gp=3&ix=112642",
+      "tags": [
+        "기술창업"
+      ],
+      "baseScore": 79,
+      "reason": "전공 역량을 실전 프로젝트나 융합 팀 활동으로 확장하기 좋은 공모전입니다."
+    },
+    {
+      "id": "we-f02bec6c10",
+      "title": "공모전 준비 중이라면? AI 교정 서비스 [교정의 신]과 함께!",
+      "source": "위비티",
+      "organizer": "교정의 신",
+      "category": "IT/AI/공학",
+      "startDate": "2026-12-30",
+      "deadline": "2026-12-31",
+      "announcementDate": "",
+      "announcementNote": "주최측 공고 확인",
+      "target": "대학생 및 일반인",
+      "prizeText": "위비티 공고 참조",
+      "prizeValue": 0,
+      "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=26&gbn=view&gp=3&ix=111812",
+      "tags": [
+        "AI·에이전트"
+      ],
+      "baseScore": 90,
+      "reason": "전자공학·임베디드·AI·SW 핵심 분야와 직결되어 건국대 전자공학부 2학년 전공 포트폴리오로 강력 추천합니다."
+    },
+    {
+      "id": "we-767a2e84ef",
+      "title": "2026 제1회 KIBE 융합디자인 공모전",
+      "source": "위비티",
+      "organizer": "(사)한국녹색플랜연구원",
+      "category": "창업/스타트업",
+      "startDate": "2026-12-30",
+      "deadline": "2026-12-31",
+      "announcementDate": "",
+      "announcementNote": "주최측 공고 확인",
+      "target": "대학생 및 일반인",
+      "prizeText": "위비티 공고 참조",
+      "prizeValue": 0,
+      "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=26&gbn=view&gp=3&ix=110826",
+      "tags": [
+        "기술창업",
+        "제품·컨셉디자인"
+      ],
+      "baseScore": 79,
+      "reason": "전공 역량을 실전 프로젝트나 융합 팀 활동으로 확장하기 좋은 공모전입니다."
     },
     {
       "id": "ck-f7d528b5e6",
@@ -126,26 +350,6 @@
       "reason": "전자공학·임베디드·AI·SW 핵심 분야와 직결되어 건국대 전자공학부 2학년 전공 포트폴리오로 강력 추천합니다."
     },
     {
-      "id": "ck-c09b09d056",
-      "title": "사진•영상•영화제 워홀메이트 홍보영상 공모전",
-      "source": "콘테스트코리아",
-      "organizer": "콘테스트코리아 공고 확인",
-      "category": "디자인/예술",
-      "startDate": "2026-12-30",
-      "deadline": "2026-12-31",
-      "announcementDate": "",
-      "announcementNote": "주최측 공고 확인",
-      "target": "대학생 및 일반인",
-      "prizeText": "콘테스트코리아 공고 참조",
-      "prizeValue": 0,
-      "url": "https://www.contestkorea.com/view.php?int_gbn=1&Txt_bcode=031210001&str_no=202612210048",
-      "tags": [
-        "제품·컨셉디자인"
-      ],
-      "baseScore": 70,
-      "reason": "다양한 분야의 대외활동 경험을 넓히고 싶을 때 참고할 수 있는 공고입니다."
-    },
-    {
       "id": "ck-afd9241aef",
       "title": "학문•과학•IT AI 온이음 DREAM 챌린지 - AI 경진대회",
       "source": "콘테스트코리아",
@@ -206,40 +410,19 @@
       "reason": "전자공학·임베디드·AI·SW 핵심 분야와 직결되어 건국대 전자공학부 2학년 전공 포트폴리오로 강력 추천합니다."
     },
     {
-      "id": "we-848c9e8f4f",
-      "title": "창업천재를 찾습니다. 3억원의 주인공이 되세요",
+      "id": "we-f1b17437c9",
+      "title": "2027년 인문사회·예체능 AI 아이디어 경진대회",
       "source": "위비티",
-      "organizer": "창업천재단 주식회사",
+      "organizer": "국립창원대학교 DRIVE 부트캠프사업단",
       "category": "IT/AI/공학",
       "startDate": "2026-12-30",
-      "deadline": "2027-01-01",
+      "deadline": "2027-01-03",
       "announcementDate": "",
       "announcementNote": "주최측 공고 확인",
       "target": "대학생 및 일반인",
       "prizeText": "위비티 공고 참조",
       "prizeValue": 0,
-      "url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=view&gp=1&ix=112588",
-      "tags": [
-        "AI·에이전트",
-        "기술창업"
-      ],
-      "baseScore": 90,
-      "reason": "전자공학·임베디드·AI·SW 핵심 분야와 직결되어 건국대 전자공학부 2학년 전공 포트폴리오로 강력 추천합니다."
-    },
-    {
-      "id": "we-6fb2bd40c5",
-      "title": "[국립경국대학교 글로컬대학추진단] 2027 AI 활용 융합인문 연구캠프 참가자 모집",
-      "source": "위비티",
-      "organizer": "국립경국대학교",
-      "category": "IT/AI/공학",
-      "startDate": "2026-12-30",
-      "deadline": "2027-01-01",
-      "announcementDate": "",
-      "announcementNote": "주최측 공고 확인",
-      "target": "대학생 및 일반인",
-      "prizeText": "위비티 공고 참조",
-      "prizeValue": 0,
-      "url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=view&gp=2&ix=113125",
+      "url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=view&gp=2&ix=113157",
       "tags": [
         "AI·에이전트"
       ],
@@ -247,187 +430,60 @@
       "reason": "전자공학·임베디드·AI·SW 핵심 분야와 직결되어 건국대 전자공학부 2학년 전공 포트폴리오로 강력 추천합니다."
     },
     {
-      "id": "we-127c4e7e3b",
-      "title": "스마트플레이 로블록스 윈터 잼 (로블록스 게임 개발 공모전)",
+      "id": "we-ed45db71f0",
+      "title": "[누코드] 제품 마케팅부터 행사 운영까지, 누코더스 3기 앰버서더 모집",
       "source": "위비티",
-      "organizer": "스마트플레이",
-      "category": "IT/AI/공학",
+      "organizer": "누코드(Nucode)",
+      "category": "영상/콘텐츠",
       "startDate": "2026-12-30",
-      "deadline": "2027-01-01",
+      "deadline": "2027-01-03",
       "announcementDate": "",
       "announcementNote": "주최측 공고 확인",
       "target": "대학생 및 일반인",
       "prizeText": "위비티 공고 참조",
       "prizeValue": 0,
-      "url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=view&gp=3&ix=113113",
+      "url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=view&gp=2&ix=113144",
       "tags": [
-        "AI·에이전트",
-        "SW·개발"
-      ],
-      "baseScore": 90,
-      "reason": "전자공학·임베디드·AI·SW 핵심 분야와 직결되어 건국대 전자공학부 2학년 전공 포트폴리오로 강력 추천합니다."
-    },
-    {
-      "id": "we-fe7ed88cef",
-      "title": "2026 AI 플레이 콘텐츠 제작 공모전",
-      "source": "위비티",
-      "organizer": "중앙대학교",
-      "category": "IT/AI/공학",
-      "startDate": "2026-12-30",
-      "deadline": "2027-01-01",
-      "announcementDate": "",
-      "announcementNote": "주최측 공고 확인",
-      "target": "대학생 및 일반인",
-      "prizeText": "위비티 공고 참조",
-      "prizeValue": 0,
-      "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=20&gbn=view&gp=1&ix=111800",
-      "tags": [
-        "AI·에이전트"
-      ],
-      "baseScore": 90,
-      "reason": "전자공학·임베디드·AI·SW 핵심 분야와 직결되어 건국대 전자공학부 2학년 전공 포트폴리오로 강력 추천합니다."
-    },
-    {
-      "id": "we-932580ae31",
-      "title": "AI 온이음 DREAM 챌린지 - AI 경진대회",
-      "source": "위비티",
-      "organizer": "교육부, 한국장학재단",
-      "category": "IT/AI/공학",
-      "startDate": "2026-12-30",
-      "deadline": "2027-01-01",
-      "announcementDate": "",
-      "announcementNote": "주최측 공고 확인",
-      "target": "대학생 및 일반인",
-      "prizeText": "위비티 공고 참조",
-      "prizeValue": 0,
-      "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=21&gbn=view&gp=1&ix=112818",
-      "tags": [
-        "AI·에이전트"
-      ],
-      "baseScore": 90,
-      "reason": "전자공학·임베디드·AI·SW 핵심 분야와 직결되어 건국대 전자공학부 2학년 전공 포트폴리오로 강력 추천합니다."
-    },
-    {
-      "id": "we-1afa53569a",
-      "title": "예원예술대학교 2026 인권 공모전",
-      "source": "위비티",
-      "organizer": "예원예술대학교",
-      "category": "창업/스타트업",
-      "startDate": "2026-12-30",
-      "deadline": "2027-01-01",
-      "announcementDate": "",
-      "announcementNote": "주최측 공고 확인",
-      "target": "대학생 및 일반인",
-      "prizeText": "위비티 공고 참조",
-      "prizeValue": 0,
-      "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=26&gbn=view&gp=2&ix=112906",
-      "tags": [
-        "기술창업"
-      ],
-      "baseScore": 79,
-      "reason": "전공 역량을 실전 프로젝트나 융합 팀 활동으로 확장하기 좋은 공모전입니다."
-    },
-    {
-      "id": "we-ce5a10a752",
-      "title": "2027 빛의소리 영아티스트 오디션 장학생 모집",
-      "source": "위비티",
-      "organizer": "사회복지법인 함께걷는아이들",
-      "category": "창업/스타트업",
-      "startDate": "2026-12-30",
-      "deadline": "2027-01-01",
-      "announcementDate": "",
-      "announcementNote": "주최측 공고 확인",
-      "target": "대학생 및 일반인",
-      "prizeText": "위비티 공고 참조",
-      "prizeValue": 0,
-      "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=26&gbn=view&gp=3&ix=112713",
-      "tags": [
-        "기술창업"
-      ],
-      "baseScore": 79,
-      "reason": "전공 역량을 실전 프로젝트나 융합 팀 활동으로 확장하기 좋은 공모전입니다."
-    },
-    {
-      "id": "we-6df08522b3",
-      "title": "통합 진에어 항공기 디자인 & 음원 공모전",
-      "source": "위비티",
-      "organizer": "진에어",
-      "category": "창업/스타트업",
-      "startDate": "2026-12-30",
-      "deadline": "2027-01-01",
-      "announcementDate": "",
-      "announcementNote": "주최측 공고 확인",
-      "target": "대학생 및 일반인",
-      "prizeText": "위비티 공고 참조",
-      "prizeValue": 0,
-      "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=26&gbn=view&gp=3&ix=112692",
-      "tags": [
-        "기술창업",
         "제품·컨셉디자인"
       ],
-      "baseScore": 79,
-      "reason": "전공 역량을 실전 프로젝트나 융합 팀 활동으로 확장하기 좋은 공모전입니다."
+      "baseScore": 70,
+      "reason": "다양한 분야의 대외활동 경험을 넓히고 싶을 때 참고할 수 있는 공고입니다."
     },
     {
-      "id": "we-1c40bca308",
-      "title": "제2회 어린이 킥보드&자전거 안전 그림그리기 대회",
+      "id": "we-d9a1485f78",
+      "title": "2027년도 통·번역 서포터즈 모집(대한적십자사 혈액관리본부) - 2027년 혈액관리본부 통·번역 서포터즈(11기) 모집",
       "source": "위비티",
-      "organizer": "주식회사 아른",
-      "category": "창업/스타트업",
+      "organizer": "대한적십자사 혈액관리본부",
+      "category": "대외활동/서포터즈",
       "startDate": "2026-12-30",
-      "deadline": "2027-01-01",
+      "deadline": "2027-01-03",
       "announcementDate": "",
       "announcementNote": "주최측 공고 확인",
       "target": "대학생 및 일반인",
       "prizeText": "위비티 공고 참조",
       "prizeValue": 0,
-      "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=26&gbn=view&gp=3&ix=112642",
-      "tags": [
-        "기술창업"
-      ],
-      "baseScore": 79,
-      "reason": "전공 역량을 실전 프로젝트나 융합 팀 활동으로 확장하기 좋은 공모전입니다."
+      "url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=view&gp=3&ix=113129",
+      "tags": [],
+      "baseScore": 45,
+      "reason": "다양한 분야의 대외활동 경험을 넓히고 싶을 때 참고할 수 있는 공고입니다."
     },
     {
-      "id": "we-f02bec6c10",
-      "title": "공모전 준비 중이라면? AI 교정 서비스 [교정의 신]과 함께!",
+      "id": "we-4b116b4513",
+      "title": "[레디네스트] 간호대학생·간호사 대상 온라인 임상 시뮬레이션 ReadySim 서포터즈 1기 모집",
       "source": "위비티",
-      "organizer": "교정의 신",
-      "category": "IT/AI/공학",
+      "organizer": "주식회사 레디네스트",
+      "category": "대외활동/서포터즈",
       "startDate": "2026-12-30",
-      "deadline": "2027-01-01",
+      "deadline": "2027-01-03",
       "announcementDate": "",
       "announcementNote": "주최측 공고 확인",
       "target": "대학생 및 일반인",
       "prizeText": "위비티 공고 참조",
       "prizeValue": 0,
-      "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=26&gbn=view&gp=3&ix=111812",
-      "tags": [
-        "AI·에이전트"
-      ],
-      "baseScore": 90,
-      "reason": "전자공학·임베디드·AI·SW 핵심 분야와 직결되어 건국대 전자공학부 2학년 전공 포트폴리오로 강력 추천합니다."
-    },
-    {
-      "id": "we-767a2e84ef",
-      "title": "2026 제1회 KIBE 융합디자인 공모전",
-      "source": "위비티",
-      "organizer": "(사)한국녹색플랜연구원",
-      "category": "창업/스타트업",
-      "startDate": "2026-12-30",
-      "deadline": "2027-01-01",
-      "announcementDate": "",
-      "announcementNote": "주최측 공고 확인",
-      "target": "대학생 및 일반인",
-      "prizeText": "위비티 공고 참조",
-      "prizeValue": 0,
-      "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=26&gbn=view&gp=3&ix=110826",
-      "tags": [
-        "기술창업",
-        "제품·컨셉디자인"
-      ],
-      "baseScore": 79,
-      "reason": "전공 역량을 실전 프로젝트나 융합 팀 활동으로 확장하기 좋은 공모전입니다."
+      "url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=view&gp=3&ix=113120",
+      "tags": [],
+      "baseScore": 48,
+      "reason": "다양한 분야의 대외활동 경험을 넓히고 싶을 때 참고할 수 있는 공고입니다."
     },
     {
       "id": "ck-6ee92f65c9",
@@ -474,97 +530,23 @@
       "reason": "전자공학·임베디드·AI·SW 핵심 분야와 직결되어 건국대 전자공학부 2학년 전공 포트폴리오로 강력 추천합니다."
     },
     {
-      "id": "ck-a50dca035b",
-      "title": "사진•영상•영화제 프뢰벨 창립 50주년 기념 가족사랑 공모전",
-      "source": "콘테스트코리아",
-      "organizer": "콘테스트코리아 공고 확인",
+      "id": "we-24c9b3014f",
+      "title": "가지고 있던 원고, 복붙했더니 내 책이 나왔다!",
+      "source": "위비티",
+      "organizer": "모두출판",
       "category": "디자인/예술",
       "startDate": "2026-12-30",
-      "deadline": "2027-01-03",
+      "deadline": "2027-01-04",
       "announcementDate": "",
       "announcementNote": "주최측 공고 확인",
       "target": "대학생 및 일반인",
-      "prizeText": "콘테스트코리아 공고 참조",
+      "prizeText": "위비티 공고 참조",
       "prizeValue": 0,
-      "url": "https://www.contestkorea.com/view.php?int_gbn=1&Txt_bcode=031210001&str_no=202612160009",
+      "url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=view&gp=1&ix=112768",
       "tags": [
         "제품·컨셉디자인"
       ],
       "baseScore": 70,
-      "reason": "다양한 분야의 대외활동 경험을 넓히고 싶을 때 참고할 수 있는 공고입니다."
-    },
-    {
-      "id": "we-ed45db71f0",
-      "title": "[누코드] 제품 마케팅부터 행사 운영까지, 누코더스 3기 앰버서더 모집",
-      "source": "위비티",
-      "organizer": "누코드(Nucode)",
-      "category": "영상/콘텐츠",
-      "startDate": "2026-12-30",
-      "deadline": "2027-01-04",
-      "announcementDate": "",
-      "announcementNote": "주최측 공고 확인",
-      "target": "대학생 및 일반인",
-      "prizeText": "위비티 공고 참조",
-      "prizeValue": 0,
-      "url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=view&gp=2&ix=113144",
-      "tags": [
-        "제품·컨셉디자인"
-      ],
-      "baseScore": 70,
-      "reason": "다양한 분야의 대외활동 경험을 넓히고 싶을 때 참고할 수 있는 공고입니다."
-    },
-    {
-      "id": "we-532cd3c704",
-      "title": "2027년도 통·번역 서포터즈 모집(대한적십자사 혈액관리본부) - 2027년 혈액관리본부 통·번역 서포터즈(11기) 모집",
-      "source": "위비티",
-      "organizer": "대한적십자사 혈액관리본부",
-      "category": "대외활동/서포터즈",
-      "startDate": "2026-12-30",
-      "deadline": "2027-01-04",
-      "announcementDate": "",
-      "announcementNote": "주최측 공고 확인",
-      "target": "대학생 및 일반인",
-      "prizeText": "위비티 공고 참조",
-      "prizeValue": 0,
-      "url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=view&gp=2&ix=113129",
-      "tags": [],
-      "baseScore": 45,
-      "reason": "다양한 분야의 대외활동 경험을 넓히고 싶을 때 참고할 수 있는 공고입니다."
-    },
-    {
-      "id": "we-d4832a2ba0",
-      "title": "[레디네스트] 간호대학생·간호사 대상 온라인 임상 시뮬레이션 ReadySim 서포터즈 1기 모집",
-      "source": "위비티",
-      "organizer": "주식회사 레디네스트",
-      "category": "대외활동/서포터즈",
-      "startDate": "2026-12-30",
-      "deadline": "2027-01-04",
-      "announcementDate": "",
-      "announcementNote": "주최측 공고 확인",
-      "target": "대학생 및 일반인",
-      "prizeText": "위비티 공고 참조",
-      "prizeValue": 0,
-      "url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=view&gp=2&ix=113120",
-      "tags": [],
-      "baseScore": 48,
-      "reason": "다양한 분야의 대외활동 경험을 넓히고 싶을 때 참고할 수 있는 공고입니다."
-    },
-    {
-      "id": "we-671681a583",
-      "title": "데이지크 서포터즈 데이밍 4기 모집",
-      "source": "위비티",
-      "organizer": "(주)데이지크",
-      "category": "대외활동/서포터즈",
-      "startDate": "2026-12-30",
-      "deadline": "2027-01-04",
-      "announcementDate": "",
-      "announcementNote": "주최측 공고 확인",
-      "target": "대학생 및 일반인",
-      "prizeText": "위비티 공고 참조",
-      "prizeValue": 0,
-      "url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=view&gp=3&ix=113107",
-      "tags": [],
-      "baseScore": 45,
       "reason": "다양한 분야의 대외활동 경험을 넓히고 싶을 때 참고할 수 있는 공고입니다."
     },
     {
@@ -609,50 +591,10 @@
       "reason": "전자공학·임베디드·AI·SW 핵심 분야와 직결되어 건국대 전자공학부 2학년 전공 포트폴리오로 강력 추천합니다."
     },
     {
-      "id": "we-f2ddb0f4fa",
-      "title": "6주만에 책쓰기 프로젝트 60기 모집 (2027 신년 작가 모집)",
+      "id": "we-3bb4832419",
+      "title": "뉴테이크 AI 영상 공모전 - NEW TAKE ON AI",
       "source": "위비티",
-      "organizer": "글ego",
-      "category": "디자인/예술",
-      "startDate": "2026-12-30",
-      "deadline": "2027-01-05",
-      "announcementDate": "",
-      "announcementNote": "주최측 공고 확인",
-      "target": "대학생 및 일반인",
-      "prizeText": "위비티 공고 참조",
-      "prizeValue": 0,
-      "url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=view&gp=1&ix=113089",
-      "tags": [
-        "제품·컨셉디자인"
-      ],
-      "baseScore": 70,
-      "reason": "다양한 분야의 대외활동 경험을 넓히고 싶을 때 참고할 수 있는 공고입니다."
-    },
-    {
-      "id": "we-24c9b3014f",
-      "title": "가지고 있던 원고, 복붙했더니 내 책이 나왔다!",
-      "source": "위비티",
-      "organizer": "모두출판",
-      "category": "디자인/예술",
-      "startDate": "2026-12-30",
-      "deadline": "2027-01-05",
-      "announcementDate": "",
-      "announcementNote": "주최측 공고 확인",
-      "target": "대학생 및 일반인",
-      "prizeText": "위비티 공고 참조",
-      "prizeValue": 0,
-      "url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=view&gp=1&ix=112768",
-      "tags": [
-        "제품·컨셉디자인"
-      ],
-      "baseScore": 70,
-      "reason": "다양한 분야의 대외활동 경험을 넓히고 싶을 때 참고할 수 있는 공고입니다."
-    },
-    {
-      "id": "we-4d399681dd",
-      "title": "2026 AI X Solution 로컬창업 IR경진대회",
-      "source": "위비티",
-      "organizer": "국립공주대학교 앵커사업단",
+      "organizer": "뉴테이크",
       "category": "IT/AI/공학",
       "startDate": "2026-12-30",
       "deadline": "2027-01-05",
@@ -661,13 +603,32 @@
       "target": "대학생 및 일반인",
       "prizeText": "위비티 공고 참조",
       "prizeValue": 0,
-      "url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=view&gp=3&ix=113103",
+      "url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=view&gp=1&ix=112589",
       "tags": [
-        "AI·에이전트",
-        "기술창업"
+        "AI·에이전트"
       ],
       "baseScore": 90,
       "reason": "전자공학·임베디드·AI·SW 핵심 분야와 직결되어 건국대 전자공학부 2학년 전공 포트폴리오로 강력 추천합니다."
+    },
+    {
+      "id": "we-13571d2b02",
+      "title": "제1회 아트파이즈 아트토이 공모전",
+      "source": "위비티",
+      "organizer": "아트파이즈",
+      "category": "창업/스타트업",
+      "startDate": "2026-12-30",
+      "deadline": "2027-01-05",
+      "announcementDate": "",
+      "announcementNote": "주최측 공고 확인",
+      "target": "대학생 및 일반인",
+      "prizeText": "위비티 공고 참조",
+      "prizeValue": 0,
+      "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=26&gbn=view&gp=3&ix=112500",
+      "tags": [
+        "기술창업"
+      ],
+      "baseScore": 79,
+      "reason": "전공 역량을 실전 프로젝트나 융합 팀 활동으로 확장하기 좋은 공모전입니다."
     },
     {
       "id": "ck-886ff18972",
@@ -690,30 +651,10 @@
       "reason": "전자공학·임베디드·AI·SW 핵심 분야와 직결되어 건국대 전자공학부 2학년 전공 포트폴리오로 강력 추천합니다."
     },
     {
-      "id": "we-3bb4832419",
-      "title": "뉴테이크 AI 영상 공모전 - NEW TAKE ON AI",
+      "id": "we-fa0fc18b28",
+      "title": "평화시장 닭똥집명물거리 로컬창업자 모집",
       "source": "위비티",
-      "organizer": "뉴테이크",
-      "category": "IT/AI/공학",
-      "startDate": "2026-12-30",
-      "deadline": "2027-01-06",
-      "announcementDate": "",
-      "announcementNote": "주최측 공고 확인",
-      "target": "대학생 및 일반인",
-      "prizeText": "위비티 공고 참조",
-      "prizeValue": 0,
-      "url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=view&gp=1&ix=112589",
-      "tags": [
-        "AI·에이전트"
-      ],
-      "baseScore": 90,
-      "reason": "전자공학·임베디드·AI·SW 핵심 분야와 직결되어 건국대 전자공학부 2학년 전공 포트폴리오로 강력 추천합니다."
-    },
-    {
-      "id": "we-13571d2b02",
-      "title": "제1회 아트파이즈 아트토이 공모전",
-      "source": "위비티",
-      "organizer": "아트파이즈",
+      "organizer": "(재)대구전통시장진흥재단",
       "category": "창업/스타트업",
       "startDate": "2026-12-30",
       "deadline": "2027-01-06",
@@ -722,12 +663,30 @@
       "target": "대학생 및 일반인",
       "prizeText": "위비티 공고 참조",
       "prizeValue": 0,
-      "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=26&gbn=view&gp=3&ix=112500",
+      "url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=view&gp=2&ix=113158",
       "tags": [
         "기술창업"
       ],
       "baseScore": 79,
       "reason": "전공 역량을 실전 프로젝트나 융합 팀 활동으로 확장하기 좋은 공모전입니다."
+    },
+    {
+      "id": "we-6f05e71ae6",
+      "title": "[꼬꼬마동산] COCOMA UTOPIA 2기 운영진(스태프) 모집",
+      "source": "위비티",
+      "organizer": "꼬꼬마동산 (COCOMA UTOPIA)",
+      "category": "기획/아이디어",
+      "startDate": "2026-12-30",
+      "deadline": "2027-01-06",
+      "announcementDate": "",
+      "announcementNote": "주최측 공고 확인",
+      "target": "대학생 및 일반인",
+      "prizeText": "위비티 공고 참조",
+      "prizeValue": 0,
+      "url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=view&gp=3&ix=113114",
+      "tags": [],
+      "baseScore": 45,
+      "reason": "다양한 분야의 대외활동 경험을 넓히고 싶을 때 참고할 수 있는 공고입니다."
     },
     {
       "id": "ck-b24c87564e",
@@ -748,11 +707,11 @@
       "reason": "다양한 분야의 대외활동 경험을 넓히고 싶을 때 참고할 수 있는 공고입니다."
     },
     {
-      "id": "we-6f05e71ae6",
-      "title": "[꼬꼬마동산] COCOMA UTOPIA 2기 운영진(스태프) 모집",
+      "id": "we-f2ddb0f4fa",
+      "title": "6주만에 책쓰기 프로젝트 60기 모집 (2027 신년 작가 모집)",
       "source": "위비티",
-      "organizer": "꼬꼬마동산 (COCOMA UTOPIA)",
-      "category": "기획/아이디어",
+      "organizer": "글ego",
+      "category": "디자인/예술",
       "startDate": "2026-12-30",
       "deadline": "2027-01-07",
       "announcementDate": "",
@@ -760,10 +719,32 @@
       "target": "대학생 및 일반인",
       "prizeText": "위비티 공고 참조",
       "prizeValue": 0,
-      "url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=view&gp=3&ix=113114",
-      "tags": [],
-      "baseScore": 45,
+      "url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=view&gp=1&ix=113089",
+      "tags": [
+        "제품·컨셉디자인"
+      ],
+      "baseScore": 70,
       "reason": "다양한 분야의 대외활동 경험을 넓히고 싶을 때 참고할 수 있는 공고입니다."
+    },
+    {
+      "id": "we-5ec1becb38",
+      "title": "대전 청년 IxR LAB 참가팀 모집 (팀 활동비 60만 원)",
+      "source": "위비티",
+      "organizer": "대전과학산업진흥원, 대전청년내일재단, 한남대학교 캠퍼스혁신파크사업단",
+      "category": "창업/스타트업",
+      "startDate": "2026-12-30",
+      "deadline": "2027-01-07",
+      "announcementDate": "",
+      "announcementNote": "주최측 공고 확인",
+      "target": "대학생 및 일반인",
+      "prizeText": "위비티 공고 참조",
+      "prizeValue": 0,
+      "url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=view&gp=3&ix=113130",
+      "tags": [
+        "기술창업"
+      ],
+      "baseScore": 79,
+      "reason": "전공 역량을 실전 프로젝트나 융합 팀 활동으로 확장하기 좋은 공모전입니다."
     },
     {
       "id": "ck-5c54620000",
@@ -786,11 +767,11 @@
       "reason": "전자공학·임베디드·AI·SW 핵심 분야와 직결되어 건국대 전자공학부 2학년 전공 포트폴리오로 강력 추천합니다."
     },
     {
-      "id": "we-cdde902e48",
-      "title": "대전 청년 IxR LAB 참가팀 모집 (팀 활동비 60만 원)",
+      "id": "we-f722f26c1d",
+      "title": "DEEPX NPU Physical AI Challenge 2027 (Make it Real)",
       "source": "위비티",
-      "organizer": "대전과학산업진흥원, 대전청년내일재단, 한남대학교 캠퍼스혁신파크사업단",
-      "category": "창업/스타트업",
+      "organizer": "(주)딥엑스",
+      "category": "IT/AI/공학",
       "startDate": "2026-12-30",
       "deadline": "2027-01-08",
       "announcementDate": "",
@@ -798,12 +779,32 @@
       "target": "대학생 및 일반인",
       "prizeText": "위비티 공고 참조",
       "prizeValue": 0,
-      "url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=view&gp=2&ix=113130",
+      "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=20&gbn=view&gp=1&ix=112961",
       "tags": [
-        "기술창업"
+        "AI·에이전트"
       ],
-      "baseScore": 79,
-      "reason": "전공 역량을 실전 프로젝트나 융합 팀 활동으로 확장하기 좋은 공모전입니다."
+      "baseScore": 90,
+      "reason": "전자공학·임베디드·AI·SW 핵심 분야와 직결되어 건국대 전자공학부 2학년 전공 포트폴리오로 강력 추천합니다."
+    },
+    {
+      "id": "we-ce4f033839",
+      "title": "2027 화랑미술제 신진작가 특별전 ZOOM-IN Edition 8 작가 공모",
+      "source": "위비티",
+      "organizer": "한국화랑협회",
+      "category": "IT/AI/공학",
+      "startDate": "2026-12-30",
+      "deadline": "2027-01-08",
+      "announcementDate": "",
+      "announcementNote": "주최측 공고 확인",
+      "target": "대학생 및 일반인",
+      "prizeText": "위비티 공고 참조",
+      "prizeValue": 0,
+      "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=26&gbn=view&gp=2&ix=113097",
+      "tags": [
+        "AI·에이전트"
+      ],
+      "baseScore": 90,
+      "reason": "전자공학·임베디드·AI·SW 핵심 분야와 직결되어 건국대 전자공학부 2학년 전공 포트폴리오로 강력 추천합니다."
     },
     {
       "id": "ck-5dacdfd97f",
@@ -826,11 +827,11 @@
       "reason": "전자공학·임베디드·AI·SW 핵심 분야와 직결되어 건국대 전자공학부 2학년 전공 포트폴리오로 강력 추천합니다."
     },
     {
-      "id": "we-f2844d17d1",
-      "title": "성동구자원봉사센터 19기 교육강사 전문봉사단 모집",
+      "id": "we-04b452a03a",
+      "title": "2027 제14회 한복쇼모델 선발대회 참가자 모집",
       "source": "위비티",
-      "organizer": "성동구자원봉사센터",
-      "category": "대외활동/서포터즈",
+      "organizer": "주식회사 미시즈모델",
+      "category": "창업/스타트업",
       "startDate": "2026-12-30",
       "deadline": "2027-01-09",
       "announcementDate": "",
@@ -838,68 +839,12 @@
       "target": "대학생 및 일반인",
       "prizeText": "위비티 공고 참조",
       "prizeValue": 0,
-      "url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=view&gp=3&ix=113108",
-      "tags": [],
-      "baseScore": 45,
-      "reason": "다양한 분야의 대외활동 경험을 넓히고 싶을 때 참고할 수 있는 공고입니다."
-    },
-    {
-      "id": "we-9aa845b34e",
-      "title": "2027년 병무청 제19기 청춘예찬기자단 모집",
-      "source": "위비티",
-      "organizer": "병무청",
-      "category": "대외활동/서포터즈",
-      "startDate": "2026-12-30",
-      "deadline": "2027-01-09",
-      "announcementDate": "",
-      "announcementNote": "주최측 공고 확인",
-      "target": "대학생 및 일반인",
-      "prizeText": "위비티 공고 참조",
-      "prizeValue": 0,
-      "url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=view&gp=3&ix=113105",
-      "tags": [],
-      "baseScore": 45,
-      "reason": "다양한 분야의 대외활동 경험을 넓히고 싶을 때 참고할 수 있는 공고입니다."
-    },
-    {
-      "id": "we-f722f26c1d",
-      "title": "DEEPX NPU Physical AI Challenge 2027 (Make it Real)",
-      "source": "위비티",
-      "organizer": "(주)딥엑스",
-      "category": "IT/AI/공학",
-      "startDate": "2026-12-30",
-      "deadline": "2027-01-09",
-      "announcementDate": "",
-      "announcementNote": "주최측 공고 확인",
-      "target": "대학생 및 일반인",
-      "prizeText": "위비티 공고 참조",
-      "prizeValue": 0,
-      "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=20&gbn=view&gp=1&ix=112961",
+      "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=26&gbn=view&gp=2&ix=113100",
       "tags": [
-        "AI·에이전트"
+        "기술창업"
       ],
-      "baseScore": 90,
-      "reason": "전자공학·임베디드·AI·SW 핵심 분야와 직결되어 건국대 전자공학부 2학년 전공 포트폴리오로 강력 추천합니다."
-    },
-    {
-      "id": "we-ce4f033839",
-      "title": "2027 화랑미술제 신진작가 특별전 ZOOM-IN Edition 8 작가 공모",
-      "source": "위비티",
-      "organizer": "한국화랑협회",
-      "category": "IT/AI/공학",
-      "startDate": "2026-12-30",
-      "deadline": "2027-01-09",
-      "announcementDate": "",
-      "announcementNote": "주최측 공고 확인",
-      "target": "대학생 및 일반인",
-      "prizeText": "위비티 공고 참조",
-      "prizeValue": 0,
-      "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=26&gbn=view&gp=2&ix=113097",
-      "tags": [
-        "AI·에이전트"
-      ],
-      "baseScore": 90,
-      "reason": "전자공학·임베디드·AI·SW 핵심 분야와 직결되어 건국대 전자공학부 2학년 전공 포트폴리오로 강력 추천합니다."
+      "baseScore": 79,
+      "reason": "전공 역량을 실전 프로젝트나 융합 팀 활동으로 확장하기 좋은 공모전입니다."
     },
     {
       "id": "ck-8dc33149d6",
@@ -920,11 +865,11 @@
       "reason": "다양한 분야의 대외활동 경험을 넓히고 싶을 때 참고할 수 있는 공고입니다."
     },
     {
-      "id": "we-6281eb8db7",
-      "title": "2027 제14회 한복쇼모델 선발대회 참가자 모집",
+      "id": "we-4a5a4d8860",
+      "title": "제1회 ALONA 웹소설 공모전",
       "source": "위비티",
-      "organizer": "주식회사 미시즈모델",
-      "category": "디자인/예술",
+      "organizer": "알로나",
+      "category": "IT/AI/공학",
       "startDate": "2026-12-30",
       "deadline": "2027-01-10",
       "announcementDate": "",
@@ -932,12 +877,51 @@
       "target": "대학생 및 일반인",
       "prizeText": "위비티 공고 참조",
       "prizeValue": 0,
-      "url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=view&gp=3&ix=113100",
+      "url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=view&gp=1&ix=112240",
       "tags": [
-        "제품·컨셉디자인"
+        "AI·에이전트",
+        "SW·개발"
       ],
-      "baseScore": 70,
+      "baseScore": 90,
+      "reason": "전자공학·임베디드·AI·SW 핵심 분야와 직결되어 건국대 전자공학부 2학년 전공 포트폴리오로 강력 추천합니다."
+    },
+    {
+      "id": "we-22744f429c",
+      "title": "[Champion] Team C 2기 모집",
+      "source": "위비티",
+      "organizer": "챔피온",
+      "category": "대외활동/서포터즈",
+      "startDate": "2026-12-30",
+      "deadline": "2027-01-10",
+      "announcementDate": "",
+      "announcementNote": "주최측 공고 확인",
+      "target": "대학생 및 일반인",
+      "prizeText": "위비티 공고 참조",
+      "prizeValue": 0,
+      "url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=view&gp=3&ix=113116",
+      "tags": [],
+      "baseScore": 45,
       "reason": "다양한 분야의 대외활동 경험을 넓히고 싶을 때 참고할 수 있는 공고입니다."
+    },
+    {
+      "id": "we-22b5f24ff8",
+      "title": "2027 서울공예박물관 시민소통 공예프로그램 전시 작가 공모",
+      "source": "위비티",
+      "organizer": "서울공예박물관",
+      "category": "창업/스타트업",
+      "startDate": "2026-12-30",
+      "deadline": "2027-01-10",
+      "announcementDate": "",
+      "announcementNote": "주최측 공고 확인",
+      "target": "대학생 및 일반인",
+      "prizeText": "위비티 공고 참조",
+      "prizeValue": 0,
+      "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=26&gbn=view&gp=3&ix=112450",
+      "tags": [
+        "기술창업"
+      ],
+      "baseScore": 79,
+      "reason": "전공 역량을 실전 프로젝트나 융합 팀 활동으로 확장하기 좋은 공모전입니다."
     },
     {
       "id": "ck-ec5ab1e04d",
@@ -1016,10 +1000,10 @@
       "reason": "다양한 분야의 대외활동 경험을 넓히고 싶을 때 참고할 수 있는 공고입니다."
     },
     {
-      "id": "we-4a5a4d8860",
-      "title": "제1회 ALONA 웹소설 공모전",
+      "id": "we-39df558424",
+      "title": "VIVID RE:PLAY 2.5 AI 영상 창작 공모전",
       "source": "위비티",
-      "organizer": "알로나",
+      "organizer": "(주)아캐인",
       "category": "IT/AI/공학",
       "startDate": "2026-12-30",
       "deadline": "2027-01-11",
@@ -1028,19 +1012,18 @@
       "target": "대학생 및 일반인",
       "prizeText": "위비티 공고 참조",
       "prizeValue": 0,
-      "url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=view&gp=1&ix=112240",
+      "url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=view&gp=1&ix=113058",
       "tags": [
-        "AI·에이전트",
-        "SW·개발"
+        "AI·에이전트"
       ],
       "baseScore": 90,
       "reason": "전자공학·임베디드·AI·SW 핵심 분야와 직결되어 건국대 전자공학부 2학년 전공 포트폴리오로 강력 추천합니다."
     },
     {
-      "id": "we-22744f429c",
-      "title": "[Champion] Team C 2기 모집",
+      "id": "we-b13954f9d2",
+      "title": "규제합리화 청년 서포터즈 규리어스 2기 모집",
       "source": "위비티",
-      "organizer": "챔피온",
+      "organizer": "국무조정실",
       "category": "대외활동/서포터즈",
       "startDate": "2026-12-30",
       "deadline": "2027-01-11",
@@ -1049,17 +1032,17 @@
       "target": "대학생 및 일반인",
       "prizeText": "위비티 공고 참조",
       "prizeValue": 0,
-      "url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=view&gp=3&ix=113116",
+      "url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=view&gp=3&ix=113117",
       "tags": [],
       "baseScore": 45,
       "reason": "다양한 분야의 대외활동 경험을 넓히고 싶을 때 참고할 수 있는 공고입니다."
     },
     {
-      "id": "we-6bcaae46a2",
-      "title": "제 7회 한국수어의 날 디자인 공모전",
+      "id": "we-dadcb9bd38",
+      "title": "GenRank.com 개발·영상 공모전 2027",
       "source": "위비티",
-      "organizer": "한국농아인협회",
-      "category": "디자인/예술",
+      "organizer": "주식회사 어크로스",
+      "category": "IT/AI/공학",
       "startDate": "2026-12-30",
       "deadline": "2027-01-11",
       "announcementDate": "",
@@ -1067,32 +1050,13 @@
       "target": "대학생 및 일반인",
       "prizeText": "위비티 공고 참조",
       "prizeValue": 0,
-      "url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=view&gp=3&ix=113104",
+      "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=21&gbn=view&gp=1&ix=112974",
       "tags": [
-        "제품·컨셉디자인"
+        "AI·에이전트",
+        "SW·개발"
       ],
-      "baseScore": 70,
-      "reason": "다양한 분야의 대외활동 경험을 넓히고 싶을 때 참고할 수 있는 공고입니다."
-    },
-    {
-      "id": "we-22b5f24ff8",
-      "title": "2027 서울공예박물관 시민소통 공예프로그램 전시 작가 공모",
-      "source": "위비티",
-      "organizer": "서울공예박물관",
-      "category": "창업/스타트업",
-      "startDate": "2026-12-30",
-      "deadline": "2027-01-11",
-      "announcementDate": "",
-      "announcementNote": "주최측 공고 확인",
-      "target": "대학생 및 일반인",
-      "prizeText": "위비티 공고 참조",
-      "prizeValue": 0,
-      "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=26&gbn=view&gp=3&ix=112450",
-      "tags": [
-        "기술창업"
-      ],
-      "baseScore": 79,
-      "reason": "전공 역량을 실전 프로젝트나 융합 팀 활동으로 확장하기 좋은 공모전입니다."
+      "baseScore": 90,
+      "reason": "전자공학·임베디드·AI·SW 핵심 분야와 직결되어 건국대 전자공학부 2학년 전공 포트폴리오로 강력 추천합니다."
     },
     {
       "id": "ck-9a51dcb348",
@@ -1133,116 +1097,19 @@
       "reason": "전자공학·임베디드·AI·SW 핵심 분야와 직결되어 건국대 전자공학부 2학년 전공 포트폴리오로 강력 추천합니다."
     },
     {
-      "id": "ck-4057491147",
-      "title": "사진•영상•영화제 VIVID RE:PLAY 2.5 AI 영상 공모전",
-      "source": "콘테스트코리아",
-      "organizer": "콘테스트코리아 공고 확인",
-      "category": "IT/AI/공학",
-      "startDate": "2026-12-30",
-      "deadline": "2027-01-11",
-      "announcementDate": "",
-      "announcementNote": "주최측 공고 확인",
-      "target": "대학생 및 일반인",
-      "prizeText": "콘테스트코리아 공고 참조",
-      "prizeValue": 0,
-      "url": "https://www.contestkorea.com/view.php?int_gbn=1&Txt_bcode=031210001&str_no=202612220026",
-      "tags": [
-        "AI·에이전트"
-      ],
-      "baseScore": 90,
-      "reason": "전자공학·임베디드·AI·SW 핵심 분야와 직결되어 건국대 전자공학부 2학년 전공 포트폴리오로 강력 추천합니다."
-    },
-    {
-      "id": "we-39df558424",
-      "title": "VIVID RE:PLAY 2.5 AI 영상 창작 공모전",
-      "source": "위비티",
-      "organizer": "(주)아캐인",
-      "category": "IT/AI/공학",
-      "startDate": "2026-12-30",
-      "deadline": "2027-01-12",
-      "announcementDate": "",
-      "announcementNote": "주최측 공고 확인",
-      "target": "대학생 및 일반인",
-      "prizeText": "위비티 공고 참조",
-      "prizeValue": 0,
-      "url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=view&gp=1&ix=113058",
-      "tags": [
-        "AI·에이전트"
-      ],
-      "baseScore": 90,
-      "reason": "전자공학·임베디드·AI·SW 핵심 분야와 직결되어 건국대 전자공학부 2학년 전공 포트폴리오로 강력 추천합니다."
-    },
-    {
-      "id": "we-5303b17596",
-      "title": "규제합리화 청년 서포터즈 규리어스 2기 모집",
-      "source": "위비티",
-      "organizer": "국무조정실",
-      "category": "대외활동/서포터즈",
-      "startDate": "2026-12-30",
-      "deadline": "2027-01-12",
-      "announcementDate": "",
-      "announcementNote": "주최측 공고 확인",
-      "target": "대학생 및 일반인",
-      "prizeText": "위비티 공고 참조",
-      "prizeValue": 0,
-      "url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=view&gp=2&ix=113117",
-      "tags": [],
-      "baseScore": 45,
-      "reason": "다양한 분야의 대외활동 경험을 넓히고 싶을 때 참고할 수 있는 공고입니다."
-    },
-    {
-      "id": "we-13ffda46e6",
-      "title": "[LG유니참 쏘피] 대학생 브랜드 마케터 이지메이트 1기 모집",
-      "source": "위비티",
-      "organizer": "LG유니참 쏘피",
-      "category": "대외활동/서포터즈",
-      "startDate": "2026-12-30",
-      "deadline": "2027-01-12",
-      "announcementDate": "",
-      "announcementNote": "주최측 공고 확인",
-      "target": "대학생 및 일반인",
-      "prizeText": "위비티 공고 참조",
-      "prizeValue": 0,
-      "url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=view&gp=3&ix=113112",
-      "tags": [],
-      "baseScore": 48,
-      "reason": "다양한 분야의 대외활동 경험을 넓히고 싶을 때 참고할 수 있는 공고입니다."
-    },
-    {
-      "id": "we-dadcb9bd38",
-      "title": "GenRank.com 개발·영상 공모전 2027",
-      "source": "위비티",
-      "organizer": "주식회사 어크로스",
-      "category": "IT/AI/공학",
-      "startDate": "2026-12-30",
-      "deadline": "2027-01-12",
-      "announcementDate": "",
-      "announcementNote": "주최측 공고 확인",
-      "target": "대학생 및 일반인",
-      "prizeText": "위비티 공고 참조",
-      "prizeValue": 0,
-      "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=21&gbn=view&gp=1&ix=112974",
-      "tags": [
-        "AI·에이전트",
-        "SW·개발"
-      ],
-      "baseScore": 90,
-      "reason": "전자공학·임베디드·AI·SW 핵심 분야와 직결되어 건국대 전자공학부 2학년 전공 포트폴리오로 강력 추천합니다."
-    },
-    {
-      "id": "we-fb6c39828a",
+      "id": "we-8611d7dc88",
       "title": "누수몬스터 누수 이야기 공모전",
       "source": "위비티",
       "organizer": "누수몬스터",
       "category": "디자인/예술",
       "startDate": "2026-12-30",
-      "deadline": "2027-01-13",
+      "deadline": "2027-01-12",
       "announcementDate": "",
       "announcementNote": "주최측 공고 확인",
       "target": "대학생 및 일반인",
       "prizeText": "위비티 공고 참조",
       "prizeValue": 0,
-      "url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=view&gp=1&ix=113146",
+      "url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=view&gp=2&ix=113146",
       "tags": [
         "제품·컨셉디자인"
       ],
@@ -1250,22 +1117,62 @@
       "reason": "다양한 분야의 대외활동 경험을 넓히고 싶을 때 참고할 수 있는 공고입니다."
     },
     {
-      "id": "ck-7948d9265f",
-      "title": "문학•문예 '학교야, 반가워!' 우리 아이 초등학교 첫걸음 수기 공모전",
-      "source": "콘테스트코리아",
-      "organizer": "콘테스트코리아 공고 확인",
-      "category": "문학/콘텐츠",
+      "id": "we-4dd580e8d2",
+      "title": "[EASTPAK] EASTPAK PACKERS 모집",
+      "source": "위비티",
+      "organizer": "이스트팩",
+      "category": "대외활동/서포터즈",
       "startDate": "2026-12-30",
       "deadline": "2027-01-13",
       "announcementDate": "",
       "announcementNote": "주최측 공고 확인",
       "target": "대학생 및 일반인",
-      "prizeText": "콘테스트코리아 공고 참조",
+      "prizeText": "위비티 공고 참조",
       "prizeValue": 0,
-      "url": "https://www.contestkorea.com/view.php?int_gbn=1&Txt_bcode=030110001&str_no=202612160027",
+      "url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=view&gp=2&ix=113153",
       "tags": [],
       "baseScore": 45,
       "reason": "다양한 분야의 대외활동 경험을 넓히고 싶을 때 참고할 수 있는 공고입니다."
+    },
+    {
+      "id": "we-555088a542",
+      "title": "제6회 WONDERCHILD 창의발명대회",
+      "source": "위비티",
+      "organizer": "매일경제MBN & GIA 미네르바 바칼로레아",
+      "category": "IT/AI/공학",
+      "startDate": "2026-12-30",
+      "deadline": "2027-01-14",
+      "announcementDate": "",
+      "announcementNote": "주최측 공고 확인",
+      "target": "대학생 및 일반인",
+      "prizeText": "위비티 공고 참조",
+      "prizeValue": 0,
+      "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=22&gbn=view&gp=1&ix=112607",
+      "tags": [
+        "AI·에이전트"
+      ],
+      "baseScore": 90,
+      "reason": "전자공학·임베디드·AI·SW 핵심 분야와 직결되어 건국대 전자공학부 2학년 전공 포트폴리오로 강력 추천합니다."
+    },
+    {
+      "id": "we-563ca43a17",
+      "title": "2027 플레디스엔터테인먼트(PLEDIS) 아이돌 공개 오디션",
+      "source": "위비티",
+      "organizer": "플레디스엔터테인먼트",
+      "category": "창업/스타트업",
+      "startDate": "2026-12-30",
+      "deadline": "2027-01-14",
+      "announcementDate": "",
+      "announcementNote": "주최측 공고 확인",
+      "target": "대학생 및 일반인",
+      "prizeText": "위비티 공고 참조",
+      "prizeValue": 0,
+      "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=26&gbn=view&gp=2&ix=113046",
+      "tags": [
+        "기술창업"
+      ],
+      "baseScore": 79,
+      "reason": "전공 역량을 실전 프로젝트나 융합 팀 활동으로 확장하기 좋은 공모전입니다."
     },
     {
       "id": "ck-dcb0d0206e",
@@ -1308,10 +1215,10 @@
       "reason": "전자공학·임베디드·AI·SW 핵심 분야와 직결되어 건국대 전자공학부 2학년 전공 포트폴리오로 강력 추천합니다."
     },
     {
-      "id": "we-555088a542",
-      "title": "제6회 WONDERCHILD 창의발명대회",
+      "id": "we-26e359602c",
+      "title": "7th Da-Ho Award Asian International Short Film Competition(단편영화 공모전)",
       "source": "위비티",
-      "organizer": "매일경제MBN & GIA 미네르바 바칼로레아",
+      "organizer": "Da-Ho Construction Co., Ltd.",
       "category": "IT/AI/공학",
       "startDate": "2026-12-30",
       "deadline": "2027-01-15",
@@ -1320,7 +1227,7 @@
       "target": "대학생 및 일반인",
       "prizeText": "위비티 공고 참조",
       "prizeValue": 0,
-      "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=22&gbn=view&gp=1&ix=112607",
+      "url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=view&gp=1&ix=110179",
       "tags": [
         "AI·에이전트"
       ],
@@ -1328,11 +1235,11 @@
       "reason": "전자공학·임베디드·AI·SW 핵심 분야와 직결되어 건국대 전자공학부 2학년 전공 포트폴리오로 강력 추천합니다."
     },
     {
-      "id": "we-563ca43a17",
-      "title": "2027 플레디스엔터테인먼트(PLEDIS) 아이돌 공개 오디션",
+      "id": "we-8f1ea08977",
+      "title": "한국대학교육협의회 제5기 미디어 서포터즈단 모집",
       "source": "위비티",
-      "organizer": "플레디스엔터테인먼트",
-      "category": "창업/스타트업",
+      "organizer": "한국대학교육협의회",
+      "category": "대외활동/서포터즈",
       "startDate": "2026-12-30",
       "deadline": "2027-01-15",
       "announcementDate": "",
@@ -1340,12 +1247,32 @@
       "target": "대학생 및 일반인",
       "prizeText": "위비티 공고 참조",
       "prizeValue": 0,
-      "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=26&gbn=view&gp=2&ix=113046",
+      "url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=view&gp=2&ix=113156",
+      "tags": [],
+      "baseScore": 45,
+      "reason": "다양한 분야의 대외활동 경험을 넓히고 싶을 때 참고할 수 있는 공고입니다."
+    },
+    {
+      "id": "ck-1b8750cb1a",
+      "title": "미술•디자인•웹툰 주한 이스라엘 대사관 마스코트 캐릭터 공모전 2026",
+      "source": "콘테스트코리아",
+      "organizer": "콘테스트코리아 공고 확인",
+      "category": "IT/AI/공학",
+      "startDate": "2026-12-30",
+      "deadline": "2027-01-15",
+      "announcementDate": "",
+      "announcementNote": "주최측 공고 확인",
+      "target": "대학생 및 일반인",
+      "prizeText": "콘테스트코리아 공고 참조",
+      "prizeValue": 0,
+      "url": "https://www.contestkorea.com/view.php?int_gbn=1&Txt_bcode=030610001&str_no=202612220019",
       "tags": [
-        "기술창업"
+        "AI·에이전트",
+        "SW·개발",
+        "제품·컨셉디자인"
       ],
-      "baseScore": 79,
-      "reason": "전공 역량을 실전 프로젝트나 융합 팀 활동으로 확장하기 좋은 공모전입니다."
+      "baseScore": 90,
+      "reason": "전자공학·임베디드·AI·SW 핵심 분야와 직결되어 건국대 전자공학부 2학년 전공 포트폴리오로 강력 추천합니다."
     },
     {
       "id": "ck-699590ad18",
@@ -1388,24 +1315,6 @@
       "reason": "다양한 분야의 대외활동 경험을 넓히고 싶을 때 참고할 수 있는 공고입니다."
     },
     {
-      "id": "ck-6825e3a821",
-      "title": "요리•뷰티•배우•오디션 디스코걸즈",
-      "source": "콘테스트코리아",
-      "organizer": "콘테스트코리아 공고 확인",
-      "category": "기획/아이디어",
-      "startDate": "2026-12-30",
-      "deadline": "2027-01-15",
-      "announcementDate": "",
-      "announcementNote": "주최측 공고 확인",
-      "target": "대학생 및 일반인",
-      "prizeText": "콘테스트코리아 공고 참조",
-      "prizeValue": 0,
-      "url": "https://www.contestkorea.com/view.php?int_gbn=1&Txt_bcode=031610001&str_no=202612220024",
-      "tags": [],
-      "baseScore": 45,
-      "reason": "다양한 분야의 대외활동 경험을 넓히고 싶을 때 참고할 수 있는 공고입니다."
-    },
-    {
       "id": "ck-dd3b6602e5",
       "title": "학문•과학•IT 제2회 WATER KOREA 대학(원)생 논문 공모전",
       "source": "콘테스트코리아",
@@ -1426,44 +1335,42 @@
       "reason": "전자공학·임베디드·AI·SW 핵심 분야와 직결되어 건국대 전자공학부 2학년 전공 포트폴리오로 강력 추천합니다."
     },
     {
-      "id": "ck-e8c57fc78b",
-      "title": "학문•과학•IT 2027 동계 청소년 IT학술대회 및 대학생 IT논문경진대회",
-      "source": "콘테스트코리아",
-      "organizer": "콘테스트코리아 공고 확인",
-      "category": "IT/AI/공학",
-      "startDate": "2026-12-30",
-      "deadline": "2027-01-15",
-      "announcementDate": "",
-      "announcementNote": "주최측 공고 확인",
-      "target": "대학생 및 일반인",
-      "prizeText": "콘테스트코리아 공고 참조",
-      "prizeValue": 0,
-      "url": "https://www.contestkorea.com/view.php?int_gbn=1&Txt_bcode=030310001&str_no=202611020040",
-      "tags": [
-        "AI·에이전트"
-      ],
-      "baseScore": 93,
-      "reason": "전자공학·임베디드·AI·SW 핵심 분야와 직결되어 건국대 전자공학부 2학년 전공 포트폴리오로 강력 추천합니다."
-    },
-    {
-      "id": "we-26e359602c",
-      "title": "7th Da-Ho Award Asian International Short Film Competition(단편영화 공모전)",
+      "id": "we-73f2a2b38a",
+      "title": "대성 AI영상광고 공모전",
       "source": "위비티",
-      "organizer": "Da-Ho Construction Co., Ltd.",
+      "organizer": "대성쎌틱에너시스 × 대성히트에너시스",
       "category": "IT/AI/공학",
       "startDate": "2026-12-30",
-      "deadline": "2027-01-16",
+      "deadline": "2027-01-17",
       "announcementDate": "",
       "announcementNote": "주최측 공고 확인",
       "target": "대학생 및 일반인",
       "prizeText": "위비티 공고 참조",
       "prizeValue": 0,
-      "url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=view&gp=1&ix=110179",
+      "url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=view&gp=1&ix=113011",
       "tags": [
         "AI·에이전트"
       ],
       "baseScore": 90,
       "reason": "전자공학·임베디드·AI·SW 핵심 분야와 직결되어 건국대 전자공학부 2학년 전공 포트폴리오로 강력 추천합니다."
+    },
+    {
+      "id": "we-1180cd5fad",
+      "title": "대전청소년수련마을 청소년운영위원회 19기 신규 위원 모집",
+      "source": "위비티",
+      "organizer": "대전청소년수련마을",
+      "category": "기획/아이디어",
+      "startDate": "2026-12-30",
+      "deadline": "2027-01-17",
+      "announcementDate": "",
+      "announcementNote": "주최측 공고 확인",
+      "target": "대학생 및 일반인",
+      "prizeText": "위비티 공고 참조",
+      "prizeValue": 0,
+      "url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=view&gp=3&ix=113131",
+      "tags": [],
+      "baseScore": 45,
+      "reason": "다양한 분야의 대외활동 경험을 넓히고 싶을 때 참고할 수 있는 공고입니다."
     },
     {
       "id": "ck-c057206253",
@@ -1508,6 +1415,28 @@
       "reason": "전자공학·임베디드·AI·SW 핵심 분야와 직결되어 건국대 전자공학부 2학년 전공 포트폴리오로 강력 추천합니다."
     },
     {
+      "id": "ck-dbe32a9860",
+      "title": "문학•문예 미술•디자인•웹툰 2026 교육박물관 특별기획전 연계 공모전",
+      "source": "콘테스트코리아",
+      "organizer": "콘테스트코리아 공고 확인",
+      "category": "IT/AI/공학",
+      "startDate": "2026-12-30",
+      "deadline": "2027-01-17",
+      "announcementDate": "",
+      "announcementNote": "주최측 공고 확인",
+      "target": "대학생 및 일반인",
+      "prizeText": "콘테스트코리아 공고 참조",
+      "prizeValue": 0,
+      "url": "https://www.contestkorea.com/view.php?int_gbn=1&Txt_bcode=030110001&str_no=202612230041",
+      "tags": [
+        "AI·에이전트",
+        "SW·개발",
+        "제품·컨셉디자인"
+      ],
+      "baseScore": 90,
+      "reason": "전자공학·임베디드·AI·SW 핵심 분야와 직결되어 건국대 전자공학부 2학년 전공 포트폴리오로 강력 추천합니다."
+    },
+    {
       "id": "ck-6d694a14d6",
       "title": "학문•과학•IT 제2회 교원그룹과 함께하는 루브 골드버그 머신 콘테스트 아시아 대표 선발대회",
       "source": "콘테스트코리아",
@@ -1528,11 +1457,11 @@
       "reason": "전자공학·임베디드·AI·SW 핵심 분야와 직결되어 건국대 전자공학부 2학년 전공 포트폴리오로 강력 추천합니다."
     },
     {
-      "id": "we-73f2a2b38a",
-      "title": "대성 AI영상광고 공모전",
+      "id": "we-9ce1addbed",
+      "title": "비보이를 사랑한 발레리나 FOREVER 영화 OST 가수 아이돌 밴드 공개 오디션",
       "source": "위비티",
-      "organizer": "대성쎌틱에너시스 × 대성히트에너시스",
-      "category": "IT/AI/공학",
+      "organizer": "쇼봄(주)",
+      "category": "창업/스타트업",
       "startDate": "2026-12-30",
       "deadline": "2027-01-18",
       "announcementDate": "",
@@ -1540,19 +1469,19 @@
       "target": "대학생 및 일반인",
       "prizeText": "위비티 공고 참조",
       "prizeValue": 0,
-      "url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=view&gp=1&ix=113011",
+      "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=26&gbn=view&gp=2&ix=113090",
       "tags": [
-        "AI·에이전트"
+        "기술창업"
       ],
-      "baseScore": 90,
-      "reason": "전자공학·임베디드·AI·SW 핵심 분야와 직결되어 건국대 전자공학부 2학년 전공 포트폴리오로 강력 추천합니다."
+      "baseScore": 79,
+      "reason": "전공 역량을 실전 프로젝트나 융합 팀 활동으로 확장하기 좋은 공모전입니다."
     },
     {
-      "id": "we-f67a1b21e8",
-      "title": "대전청소년수련마을 청소년운영위원회 19기  위원 모집",
+      "id": "we-b3a754ea59",
+      "title": "천만문화재단 2027 CHUNMAN ART for Young 공모",
       "source": "위비티",
-      "organizer": "대전청소년수련마을",
-      "category": "기획/아이디어",
+      "organizer": "재단법인 천만문화재단",
+      "category": "창업/스타트업",
       "startDate": "2026-12-30",
       "deadline": "2027-01-18",
       "announcementDate": "",
@@ -1560,31 +1489,12 @@
       "target": "대학생 및 일반인",
       "prizeText": "위비티 공고 참조",
       "prizeValue": 0,
-      "url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=view&gp=2&ix=113131",
-      "tags": [],
-      "baseScore": 45,
-      "reason": "다양한 분야의 대외활동 경험을 넓히고 싶을 때 참고할 수 있는 공고입니다."
-    },
-    {
-      "id": "we-4d992d1cf0",
-      "title": "대구국제개발협력센터 2026 개발협력 공모전 (대구에서 만나는 세계: 일상 속 SDGs 챌린지)",
-      "source": "위비티",
-      "organizer": "대구국제개발협력센터",
-      "category": "IT/AI/공학",
-      "startDate": "2026-12-30",
-      "deadline": "2027-01-18",
-      "announcementDate": "",
-      "announcementNote": "주최측 공고 확인",
-      "target": "대학생 및 일반인",
-      "prizeText": "위비티 공고 참조",
-      "prizeValue": 0,
-      "url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=view&gp=3&ix=113102",
+      "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=26&gbn=view&gp=3&ix=112880",
       "tags": [
-        "AI·에이전트",
-        "SW·개발"
+        "기술창업"
       ],
-      "baseScore": 90,
-      "reason": "전자공학·임베디드·AI·SW 핵심 분야와 직결되어 건국대 전자공학부 2학년 전공 포트폴리오로 강력 추천합니다."
+      "baseScore": 79,
+      "reason": "전공 역량을 실전 프로젝트나 융합 팀 활동으로 확장하기 좋은 공모전입니다."
     },
     {
       "id": "ck-4babb695c1",
@@ -1625,64 +1535,24 @@
       "reason": "다양한 분야의 대외활동 경험을 넓히고 싶을 때 참고할 수 있는 공고입니다."
     },
     {
-      "id": "ck-8efee0d464",
-      "title": "요리•뷰티•배우•오디션 2027 YG AUDITION TOUR",
-      "source": "콘테스트코리아",
-      "organizer": "콘테스트코리아 공고 확인",
+      "id": "we-6eeeb8fef6",
+      "title": "외국어 자격증 취득하고 취업·진학 경쟁력 높이자! 대교랭귀지스퀘어 외국어 자격증 준비",
+      "source": "위비티",
+      "organizer": "대교랭귀지스퀘어",
       "category": "IT/AI/공학",
       "startDate": "2026-12-30",
-      "deadline": "2027-01-18",
+      "deadline": "2027-01-20",
       "announcementDate": "",
       "announcementNote": "주최측 공고 확인",
       "target": "대학생 및 일반인",
-      "prizeText": "콘테스트코리아 공고 참조",
+      "prizeText": "위비티 공고 참조",
       "prizeValue": 0,
-      "url": "https://www.contestkorea.com/view.php?int_gbn=1&Txt_bcode=031610001&str_no=202612220027",
+      "url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=view&gp=1&ix=113010",
       "tags": [
         "AI·에이전트"
       ],
       "baseScore": 90,
       "reason": "전자공학·임베디드·AI·SW 핵심 분야와 직결되어 건국대 전자공학부 2학년 전공 포트폴리오로 강력 추천합니다."
-    },
-    {
-      "id": "we-9ce1addbed",
-      "title": "비보이를 사랑한 발레리나 FOREVER 영화 OST 가수 아이돌 밴드 공개 오디션",
-      "source": "위비티",
-      "organizer": "쇼봄(주)",
-      "category": "창업/스타트업",
-      "startDate": "2026-12-30",
-      "deadline": "2027-01-19",
-      "announcementDate": "",
-      "announcementNote": "주최측 공고 확인",
-      "target": "대학생 및 일반인",
-      "prizeText": "위비티 공고 참조",
-      "prizeValue": 0,
-      "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=26&gbn=view&gp=2&ix=113090",
-      "tags": [
-        "기술창업"
-      ],
-      "baseScore": 79,
-      "reason": "전공 역량을 실전 프로젝트나 융합 팀 활동으로 확장하기 좋은 공모전입니다."
-    },
-    {
-      "id": "we-b02a71b35f",
-      "title": "천만문화재단 2027 CHUNMAN ART for Young 공모",
-      "source": "위비티",
-      "organizer": "재단법인 천만문화재단",
-      "category": "창업/스타트업",
-      "startDate": "2026-12-30",
-      "deadline": "2027-01-19",
-      "announcementDate": "",
-      "announcementNote": "주최측 공고 확인",
-      "target": "대학생 및 일반인",
-      "prizeText": "위비티 공고 참조",
-      "prizeValue": 0,
-      "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=26&gbn=view&gp=2&ix=112880",
-      "tags": [
-        "기술창업"
-      ],
-      "baseScore": 79,
-      "reason": "전공 역량을 실전 프로젝트나 융합 팀 활동으로 확장하기 좋은 공모전입니다."
     },
     {
       "id": "ck-afecd813a4",
@@ -1705,51 +1575,13 @@
       "reason": "전자공학·임베디드·AI·SW 핵심 분야와 직결되어 건국대 전자공학부 2학년 전공 포트폴리오로 강력 추천합니다."
     },
     {
-      "id": "we-6eeeb8fef6",
-      "title": "외국어 자격증 취득하고 취업·진학 경쟁력 높이자! 대교랭귀지스퀘어 외국어 자격증 준비",
-      "source": "위비티",
-      "organizer": "대교랭귀지스퀘어",
-      "category": "IT/AI/공학",
-      "startDate": "2026-12-30",
-      "deadline": "2027-01-21",
-      "announcementDate": "",
-      "announcementNote": "주최측 공고 확인",
-      "target": "대학생 및 일반인",
-      "prizeText": "위비티 공고 참조",
-      "prizeValue": 0,
-      "url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=view&gp=1&ix=113010",
-      "tags": [
-        "AI·에이전트"
-      ],
-      "baseScore": 90,
-      "reason": "전자공학·임베디드·AI·SW 핵심 분야와 직결되어 건국대 전자공학부 2학년 전공 포트폴리오로 강력 추천합니다."
-    },
-    {
-      "id": "ck-ebf95befed",
-      "title": "음악•콩쿠르•댄스 제149회 한국영재클래식 전국음악콩쿠르",
-      "source": "콘테스트코리아",
-      "organizer": "콘테스트코리아 공고 확인",
-      "category": "대외활동/서포터즈",
-      "startDate": "2026-12-30",
-      "deadline": "2027-01-22",
-      "announcementDate": "",
-      "announcementNote": "주최측 공고 확인",
-      "target": "대학생 및 일반인",
-      "prizeText": "콘테스트코리아 공고 참조",
-      "prizeValue": 0,
-      "url": "https://www.contestkorea.com/view.php?int_gbn=1&Txt_bcode=030910001&str_no=202612240009",
-      "tags": [],
-      "baseScore": 45,
-      "reason": "다양한 분야의 대외활동 경험을 넓히고 싶을 때 참고할 수 있는 공고입니다."
-    },
-    {
       "id": "we-e72288114c",
       "title": "폰트 출시 기념 ㅂㅇㅅㅁ 디자인 공모전",
       "source": "위비티",
       "organizer": "밝은성모안과의원",
       "category": "IT/AI/공학",
       "startDate": "2026-12-30",
-      "deadline": "2027-01-23",
+      "deadline": "2027-01-22",
       "announcementDate": "",
       "announcementNote": "주최측 공고 확인",
       "target": "대학생 및 일반인",
@@ -1770,13 +1602,147 @@
       "organizer": "국립어린이청소년도서관",
       "category": "창업/스타트업",
       "startDate": "2026-12-30",
-      "deadline": "2027-01-23",
+      "deadline": "2027-01-22",
       "announcementDate": "",
       "announcementNote": "주최측 공고 확인",
       "target": "대학생 및 일반인",
       "prizeText": "위비티 공고 참조",
       "prizeValue": 0,
       "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=26&gbn=view&gp=2&ix=113093",
+      "tags": [
+        "기술창업"
+      ],
+      "baseScore": 79,
+      "reason": "전공 역량을 실전 프로젝트나 융합 팀 활동으로 확장하기 좋은 공모전입니다."
+    },
+    {
+      "id": "ck-4321a9745f",
+      "title": "음악•콩쿠르•댄스 제 14 회 IAFM Köln[독일 쾰른음악원] 온라인 단기연수",
+      "source": "콘테스트코리아",
+      "organizer": "콘테스트코리아 공고 확인",
+      "category": "기획/아이디어",
+      "startDate": "2026-12-30",
+      "deadline": "2027-01-22",
+      "announcementDate": "",
+      "announcementNote": "주최측 공고 확인",
+      "target": "대학생 및 일반인",
+      "prizeText": "콘테스트코리아 공고 참조",
+      "prizeValue": 0,
+      "url": "https://www.contestkorea.com/view.php?int_gbn=1&Txt_bcode=030910001&str_no=202612290040",
+      "tags": [],
+      "baseScore": 45,
+      "reason": "다양한 분야의 대외활동 경험을 넓히고 싶을 때 참고할 수 있는 공고입니다."
+    },
+    {
+      "id": "ck-ebf95befed",
+      "title": "음악•콩쿠르•댄스 제149회 한국영재클래식 전국음악콩쿠르",
+      "source": "콘테스트코리아",
+      "organizer": "콘테스트코리아 공고 확인",
+      "category": "대외활동/서포터즈",
+      "startDate": "2026-12-30",
+      "deadline": "2027-01-22",
+      "announcementDate": "",
+      "announcementNote": "주최측 공고 확인",
+      "target": "대학생 및 일반인",
+      "prizeText": "콘테스트코리아 공고 참조",
+      "prizeValue": 0,
+      "url": "https://www.contestkorea.com/view.php?int_gbn=1&Txt_bcode=030910001&str_no=202612240009",
+      "tags": [],
+      "baseScore": 45,
+      "reason": "다양한 분야의 대외활동 경험을 넓히고 싶을 때 참고할 수 있는 공고입니다."
+    },
+    {
+      "id": "we-f1771dd4fa",
+      "title": "2027 서울드럼페스티벌 시민기획단 모집",
+      "source": "위비티",
+      "organizer": "서울특별시",
+      "category": "대외활동/서포터즈",
+      "startDate": "2026-12-30",
+      "deadline": "2027-01-24",
+      "announcementDate": "",
+      "announcementNote": "주최측 공고 확인",
+      "target": "대학생 및 일반인",
+      "prizeText": "위비티 공고 참조",
+      "prizeValue": 0,
+      "url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=view&gp=1&ix=113166",
+      "tags": [],
+      "baseScore": 45,
+      "reason": "다양한 분야의 대외활동 경험을 넓히고 싶을 때 참고할 수 있는 공고입니다."
+    },
+    {
+      "id": "we-ca70189de1",
+      "title": "한국인공지능올림피아드 (KOAI) 2027",
+      "source": "위비티",
+      "organizer": "한국정보기술진흥원",
+      "category": "IT/AI/공학",
+      "startDate": "2026-12-30",
+      "deadline": "2027-01-24",
+      "announcementDate": "",
+      "announcementNote": "주최측 공고 확인",
+      "target": "대학생 및 일반인",
+      "prizeText": "위비티 공고 참조",
+      "prizeValue": 0,
+      "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=20&gbn=view&gp=1&ix=112714",
+      "tags": [
+        "AI·에이전트"
+      ],
+      "baseScore": 90,
+      "reason": "전자공학·임베디드·AI·SW 핵심 분야와 직결되어 건국대 전자공학부 2학년 전공 포트폴리오로 강력 추천합니다."
+    },
+    {
+      "id": "we-79d82a2415",
+      "title": "감성사운드 AI 작곡 콘테스트 (1등 200만 원+음원 발매)",
+      "source": "위비티",
+      "organizer": "감성사운드",
+      "category": "IT/AI/공학",
+      "startDate": "2026-12-30",
+      "deadline": "2027-01-24",
+      "announcementDate": "",
+      "announcementNote": "주최측 공고 확인",
+      "target": "대학생 및 일반인",
+      "prizeText": "위비티 공고 참조",
+      "prizeValue": 0,
+      "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=26&gbn=view&gp=2&ix=113091",
+      "tags": [
+        "AI·에이전트"
+      ],
+      "baseScore": 90,
+      "reason": "전자공학·임베디드·AI·SW 핵심 분야와 직결되어 건국대 전자공학부 2학년 전공 포트폴리오로 강력 추천합니다."
+    },
+    {
+      "id": "we-2c902e1465",
+      "title": "제6회 하나금융그룹 하나아트버스 발달장애인 미술공모전",
+      "source": "위비티",
+      "organizer": "하나금융그룹",
+      "category": "창업/스타트업",
+      "startDate": "2026-12-30",
+      "deadline": "2027-01-24",
+      "announcementDate": "",
+      "announcementNote": "주최측 공고 확인",
+      "target": "대학생 및 일반인",
+      "prizeText": "위비티 공고 참조",
+      "prizeValue": 0,
+      "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=26&gbn=view&gp=3&ix=112548",
+      "tags": [
+        "기술창업"
+      ],
+      "baseScore": 79,
+      "reason": "전공 역량을 실전 프로젝트나 융합 팀 활동으로 확장하기 좋은 공모전입니다."
+    },
+    {
+      "id": "ck-1822a50300",
+      "title": "아이디어•건축•창업 [토마토들] 자소서 꾸미기 공모전",
+      "source": "콘테스트코리아",
+      "organizer": "콘테스트코리아 공고 확인",
+      "category": "창업/스타트업",
+      "startDate": "2026-12-30",
+      "deadline": "2027-01-24",
+      "announcementDate": "",
+      "announcementNote": "주최측 공고 확인",
+      "target": "대학생 및 일반인",
+      "prizeText": "콘테스트코리아 공고 참조",
+      "prizeValue": 0,
+      "url": "https://www.contestkorea.com/view.php?int_gbn=1&Txt_bcode=031410001&str_no=202612290035",
       "tags": [
         "기술창업"
       ],
@@ -1864,11 +1830,11 @@
       "reason": "전자공학·임베디드·AI·SW 핵심 분야와 직결되어 건국대 전자공학부 2학년 전공 포트폴리오로 강력 추천합니다."
     },
     {
-      "id": "we-23e8861f58",
-      "title": "별거 아닌 경험 공모전 (총상금 30만원, 50자부터 응모)",
+      "id": "we-99ff94e8a8",
+      "title": "마포구학교밖청소년지원센터 정서멘토링 온기종기 6기 멘토 모집",
       "source": "위비티",
-      "organizer": "취뽀",
-      "category": "창업/스타트업",
+      "organizer": "마포구학교밖청소년지원센터",
+      "category": "대외활동/서포터즈",
       "startDate": "2026-12-30",
       "deadline": "2027-01-25",
       "announcementDate": "",
@@ -1876,19 +1842,17 @@
       "target": "대학생 및 일반인",
       "prizeText": "위비티 공고 참조",
       "prizeValue": 0,
-      "url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=view&gp=3&ix=113106",
-      "tags": [
-        "기술창업"
-      ],
-      "baseScore": 79,
-      "reason": "전공 역량을 실전 프로젝트나 융합 팀 활동으로 확장하기 좋은 공모전입니다."
+      "url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=view&gp=2&ix=113152",
+      "tags": [],
+      "baseScore": 45,
+      "reason": "다양한 분야의 대외활동 경험을 넓히고 싶을 때 참고할 수 있는 공고입니다."
     },
     {
-      "id": "we-ca70189de1",
-      "title": "한국인공지능올림피아드 (KOAI) 2027",
+      "id": "we-dd5474d9b4",
+      "title": "[BB LAB] 2027 글로벌 Z세대 웰니스 에디터 BBGLZ(비글즈) 1기 모집 (내용 수정)",
       "source": "위비티",
-      "organizer": "한국정보기술진흥원",
-      "category": "IT/AI/공학",
+      "organizer": "뉴트리원",
+      "category": "문학/콘텐츠",
       "startDate": "2026-12-30",
       "deadline": "2027-01-25",
       "announcementDate": "",
@@ -1896,52 +1860,28 @@
       "target": "대학생 및 일반인",
       "prizeText": "위비티 공고 참조",
       "prizeValue": 0,
-      "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=20&gbn=view&gp=1&ix=112714",
-      "tags": [
-        "AI·에이전트"
-      ],
-      "baseScore": 90,
-      "reason": "전자공학·임베디드·AI·SW 핵심 분야와 직결되어 건국대 전자공학부 2학년 전공 포트폴리오로 강력 추천합니다."
+      "url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=view&gp=3&ix=113115",
+      "tags": [],
+      "baseScore": 45,
+      "reason": "다양한 분야의 대외활동 경험을 넓히고 싶을 때 참고할 수 있는 공고입니다."
     },
     {
-      "id": "we-79d82a2415",
-      "title": "감성사운드 AI 작곡 콘테스트 (1등 200만 원+음원 발매)",
-      "source": "위비티",
-      "organizer": "감성사운드",
-      "category": "IT/AI/공학",
+      "id": "ck-be3720ac43",
+      "title": "문학•문예 문학광장 제123기 신인문학상 공모",
+      "source": "콘테스트코리아",
+      "organizer": "콘테스트코리아 공고 확인",
+      "category": "문학/콘텐츠",
       "startDate": "2026-12-30",
       "deadline": "2027-01-25",
       "announcementDate": "",
       "announcementNote": "주최측 공고 확인",
       "target": "대학생 및 일반인",
-      "prizeText": "위비티 공고 참조",
+      "prizeText": "콘테스트코리아 공고 참조",
       "prizeValue": 0,
-      "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=26&gbn=view&gp=2&ix=113091",
-      "tags": [
-        "AI·에이전트"
-      ],
-      "baseScore": 90,
-      "reason": "전자공학·임베디드·AI·SW 핵심 분야와 직결되어 건국대 전자공학부 2학년 전공 포트폴리오로 강력 추천합니다."
-    },
-    {
-      "id": "we-2c902e1465",
-      "title": "제6회 하나금융그룹 하나아트버스 발달장애인 미술공모전",
-      "source": "위비티",
-      "organizer": "하나금융그룹",
-      "category": "창업/스타트업",
-      "startDate": "2026-12-30",
-      "deadline": "2027-01-25",
-      "announcementDate": "",
-      "announcementNote": "주최측 공고 확인",
-      "target": "대학생 및 일반인",
-      "prizeText": "위비티 공고 참조",
-      "prizeValue": 0,
-      "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=26&gbn=view&gp=3&ix=112548",
-      "tags": [
-        "기술창업"
-      ],
-      "baseScore": 79,
-      "reason": "전공 역량을 실전 프로젝트나 융합 팀 활동으로 확장하기 좋은 공모전입니다."
+      "url": "https://www.contestkorea.com/view.php?int_gbn=1&Txt_bcode=030110001&str_no=202612300004",
+      "tags": [],
+      "baseScore": 45,
+      "reason": "다양한 분야의 대외활동 경험을 넓히고 싶을 때 참고할 수 있는 공고입니다."
     },
     {
       "id": "ck-031b8908ed",
@@ -1962,22 +1902,66 @@
       "reason": "다양한 분야의 대외활동 경험을 넓히고 싶을 때 참고할 수 있는 공고입니다."
     },
     {
-      "id": "we-dd5474d9b4",
-      "title": "[BB LAB] 2027 글로벌 Z세대 웰니스 에디터 BBGLZ(비글즈) 1기 모집 (내용 수정)",
-      "source": "위비티",
-      "organizer": "뉴트리원",
-      "category": "문학/콘텐츠",
+      "id": "ck-cdd726b5ed",
+      "title": "학문•과학•IT 2027년 1월 KESEL Winter 영어 말하기 대회",
+      "source": "콘테스트코리아",
+      "organizer": "콘테스트코리아 공고 확인",
+      "category": "IT/AI/공학",
       "startDate": "2026-12-30",
-      "deadline": "2027-01-26",
+      "deadline": "2027-01-27",
+      "announcementDate": "",
+      "announcementNote": "주최측 공고 확인",
+      "target": "대학생 및 일반인",
+      "prizeText": "콘테스트코리아 공고 참조",
+      "prizeValue": 0,
+      "url": "https://www.contestkorea.com/view.php?int_gbn=1&Txt_bcode=030310001&str_no=202612290037",
+      "tags": [
+        "AI·에이전트"
+      ],
+      "baseScore": 90,
+      "reason": "전자공학·임베디드·AI·SW 핵심 분야와 직결되어 건국대 전자공학부 2학년 전공 포트폴리오로 강력 추천합니다."
+    },
+    {
+      "id": "we-cf9c4f9936",
+      "title": "2027 아이테르 미술전시 공모 (AITHER Artist Open Call 2027)",
+      "source": "위비티",
+      "organizer": "아이테르 (AITHER)",
+      "category": "IT/AI/공학",
+      "startDate": "2026-12-30",
+      "deadline": "2027-01-28",
       "announcementDate": "",
       "announcementNote": "주최측 공고 확인",
       "target": "대학생 및 일반인",
       "prizeText": "위비티 공고 참조",
       "prizeValue": 0,
-      "url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=view&gp=3&ix=113115",
-      "tags": [],
-      "baseScore": 45,
-      "reason": "다양한 분야의 대외활동 경험을 넓히고 싶을 때 참고할 수 있는 공고입니다."
+      "url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=view&gp=2&ix=113143",
+      "tags": [
+        "AI·에이전트"
+      ],
+      "baseScore": 90,
+      "reason": "전자공학·임베디드·AI·SW 핵심 분야와 직결되어 건국대 전자공학부 2학년 전공 포트폴리오로 강력 추천합니다."
+    },
+    {
+      "id": "ck-5173e887a0",
+      "title": "미술•디자인•웹툰 2027 아이테르 미술전시 공모",
+      "source": "콘테스트코리아",
+      "organizer": "콘테스트코리아 공고 확인",
+      "category": "IT/AI/공학",
+      "startDate": "2026-12-30",
+      "deadline": "2027-01-28",
+      "announcementDate": "",
+      "announcementNote": "주최측 공고 확인",
+      "target": "대학생 및 일반인",
+      "prizeText": "콘테스트코리아 공고 참조",
+      "prizeValue": 0,
+      "url": "https://www.contestkorea.com/view.php?int_gbn=1&Txt_bcode=030610001&str_no=202612290038",
+      "tags": [
+        "AI·에이전트",
+        "SW·개발",
+        "제품·컨셉디자인"
+      ],
+      "baseScore": 90,
+      "reason": "전자공학·임베디드·AI·SW 핵심 분야와 직결되어 건국대 전자공학부 2학년 전공 포트폴리오로 강력 추천합니다."
     },
     {
       "id": "ck-54d383509e",
@@ -1998,11 +1982,11 @@
       "reason": "다양한 분야의 대외활동 경험을 넓히고 싶을 때 참고할 수 있는 공고입니다."
     },
     {
-      "id": "we-cf9c4f9936",
-      "title": "2027 아이테르 미술전시 공모 (AITHER Artist Open Call 2027)",
+      "id": "we-2135bcb4bb",
+      "title": "제13회 아트인더글라스 작가 공모전 : 시각예술 전 분야",
       "source": "위비티",
-      "organizer": "아이테르 (AITHER)",
-      "category": "IT/AI/공학",
+      "organizer": "와이넬",
+      "category": "창업/스타트업",
       "startDate": "2026-12-30",
       "deadline": "2027-01-29",
       "announcementDate": "",
@@ -2010,9 +1994,31 @@
       "target": "대학생 및 일반인",
       "prizeText": "위비티 공고 참조",
       "prizeValue": 0,
-      "url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=view&gp=2&ix=113143",
+      "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=26&gbn=view&gp=2&ix=113017",
       "tags": [
-        "AI·에이전트"
+        "기술창업"
+      ],
+      "baseScore": 79,
+      "reason": "전공 역량을 실전 프로젝트나 융합 팀 활동으로 확장하기 좋은 공모전입니다."
+    },
+    {
+      "id": "ck-2899d33c4b",
+      "title": "미술•디자인•웹툰 [KR갤러리] 2027년 전시 대관 작가 2차 모집",
+      "source": "콘테스트코리아",
+      "organizer": "콘테스트코리아 공고 확인",
+      "category": "IT/AI/공학",
+      "startDate": "2026-12-30",
+      "deadline": "2027-01-29",
+      "announcementDate": "",
+      "announcementNote": "주최측 공고 확인",
+      "target": "대학생 및 일반인",
+      "prizeText": "콘테스트코리아 공고 참조",
+      "prizeValue": 0,
+      "url": "https://www.contestkorea.com/view.php?int_gbn=1&Txt_bcode=030610001&str_no=202612290023",
+      "tags": [
+        "AI·에이전트",
+        "SW·개발",
+        "제품·컨셉디자인"
       ],
       "baseScore": 90,
       "reason": "전자공학·임베디드·AI·SW 핵심 분야와 직결되어 건국대 전자공학부 2학년 전공 포트폴리오로 강력 추천합니다."
@@ -2054,8 +2060,64 @@
       "reason": "다양한 분야의 대외활동 경험을 넓히고 싶을 때 참고할 수 있는 공고입니다."
     },
     {
-      "id": "ck-0542cbbe66",
-      "title": "1. 제1회 AI 문해력 경진대회",
+      "id": "ck-c4bcff5d21",
+      "title": "1. [KR갤러리] 2027년 전시 대관 작가 2차 모집",
+      "source": "콘테스트코리아",
+      "organizer": "콘테스트코리아 공고 확인",
+      "category": "기획/아이디어",
+      "startDate": "2026-12-30",
+      "deadline": "2027-01-29",
+      "announcementDate": "",
+      "announcementNote": "주최측 공고 확인",
+      "target": "대학생 및 일반인",
+      "prizeText": "콘테스트코리아 공고 참조",
+      "prizeValue": 0,
+      "url": "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=030610001&str_no=202612290023",
+      "tags": [],
+      "baseScore": 45,
+      "reason": "다양한 분야의 대외활동 경험을 넓히고 싶을 때 참고할 수 있는 공고입니다."
+    },
+    {
+      "id": "ck-0576dbc8d1",
+      "title": "2. 2027 아이테르 미술전시 공모",
+      "source": "콘테스트코리아",
+      "organizer": "콘테스트코리아 공고 확인",
+      "category": "디자인/예술",
+      "startDate": "2026-12-30",
+      "deadline": "2027-01-29",
+      "announcementDate": "",
+      "announcementNote": "주최측 공고 확인",
+      "target": "대학생 및 일반인",
+      "prizeText": "콘테스트코리아 공고 참조",
+      "prizeValue": 0,
+      "url": "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=030610001&str_no=202612290038",
+      "tags": [
+        "제품·컨셉디자인"
+      ],
+      "baseScore": 70,
+      "reason": "다양한 분야의 대외활동 경험을 넓히고 싶을 때 참고할 수 있는 공고입니다."
+    },
+    {
+      "id": "ck-dd1c53dbeb",
+      "title": "3. 2027년 1월 KESEL Winter 영어 말하기 대회",
+      "source": "콘테스트코리아",
+      "organizer": "콘테스트코리아 공고 확인",
+      "category": "기획/아이디어",
+      "startDate": "2026-12-30",
+      "deadline": "2027-01-29",
+      "announcementDate": "",
+      "announcementNote": "주최측 공고 확인",
+      "target": "대학생 및 일반인",
+      "prizeText": "콘테스트코리아 공고 참조",
+      "prizeValue": 0,
+      "url": "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=030310001&str_no=202612290037",
+      "tags": [],
+      "baseScore": 45,
+      "reason": "다양한 분야의 대외활동 경험을 넓히고 싶을 때 참고할 수 있는 공고입니다."
+    },
+    {
+      "id": "ck-e029e8d9de",
+      "title": "4. 제1회 AI 문해력 경진대회",
       "source": "콘테스트코리아",
       "organizer": "콘테스트코리아 공고 확인",
       "category": "IT/AI/공학",
@@ -2074,8 +2136,8 @@
       "reason": "전자공학·임베디드·AI·SW 핵심 분야와 직결되어 건국대 전자공학부 2학년 전공 포트폴리오로 강력 추천합니다."
     },
     {
-      "id": "ck-a15f0d6104",
-      "title": "2. 우분투하우스 AI 영상 공모전",
+      "id": "ck-d9b1bd5ecb",
+      "title": "5. 우분투하우스 AI 영상 공모전",
       "source": "콘테스트코리아",
       "organizer": "콘테스트코리아 공고 확인",
       "category": "IT/AI/공학",
@@ -2094,8 +2156,8 @@
       "reason": "전자공학·임베디드·AI·SW 핵심 분야와 직결되어 건국대 전자공학부 2학년 전공 포트폴리오로 강력 추천합니다."
     },
     {
-      "id": "ck-89f0d3c385",
-      "title": "3. 제3회 AYMS-NYAG 국제음악콩쿠르",
+      "id": "ck-46d1585ec4",
+      "title": "6. 제3회 AYMS-NYAG 국제음악콩쿠르",
       "source": "콘테스트코리아",
       "organizer": "콘테스트코리아 공고 확인",
       "category": "기획/아이디어",
@@ -2112,8 +2174,8 @@
       "reason": "다양한 분야의 대외활동 경험을 넓히고 싶을 때 참고할 수 있는 공고입니다."
     },
     {
-      "id": "ck-58867835e7",
-      "title": "4. 2027 제6회 전국 장애·非장애 대학(원)생 창업경진대회",
+      "id": "ck-7459f23584",
+      "title": "7. 2027 제6회 전국 장애·非장애 대학(원)생 창업경진대회",
       "source": "콘테스트코리아",
       "organizer": "콘테스트코리아 공고 확인",
       "category": "창업/스타트업",
@@ -2132,8 +2194,8 @@
       "reason": "전공 역량을 실전 프로젝트나 융합 팀 활동으로 확장하기 좋은 공모전입니다."
     },
     {
-      "id": "ck-d63d72a2f4",
-      "title": "5. 2027 WEC 영어말하기대회 대전",
+      "id": "ck-d4e3dd7611",
+      "title": "8. 2027 WEC 영어말하기대회 대전",
       "source": "콘테스트코리아",
       "organizer": "콘테스트코리아 공고 확인",
       "category": "기획/아이디어",
@@ -2150,8 +2212,8 @@
       "reason": "다양한 분야의 대외활동 경험을 넓히고 싶을 때 참고할 수 있는 공고입니다."
     },
     {
-      "id": "ck-d21629a513",
-      "title": "6. 2027 전국 영어말하기대회 (WEC English Speech Contest)",
+      "id": "ck-fab2ea69a8",
+      "title": "9. 2027 전국 영어말하기대회 (WEC English Speech Contest)",
       "source": "콘테스트코리아",
       "organizer": "콘테스트코리아 공고 확인",
       "category": "기획/아이디어",
@@ -2168,8 +2230,8 @@
       "reason": "다양한 분야의 대외활동 경험을 넓히고 싶을 때 참고할 수 있는 공고입니다."
     },
     {
-      "id": "ck-0e079f832c",
-      "title": "7. 2027 아원아트 전국음악콩쿠르",
+      "id": "ck-b84b1d65df",
+      "title": "10. 2027 아원아트 전국음악콩쿠르",
       "source": "콘테스트코리아",
       "organizer": "콘테스트코리아 공고 확인",
       "category": "기획/아이디어",
@@ -2186,11 +2248,11 @@
       "reason": "다양한 분야의 대외활동 경험을 넓히고 싶을 때 참고할 수 있는 공고입니다."
     },
     {
-      "id": "ck-088ed9ce17",
-      "title": "8. 감성사운드 AI 작곡 콘테스트",
+      "id": "ck-ca4c359f48",
+      "title": "1. 이비터짐 서포터즈 앱 테스터 모집",
       "source": "콘테스트코리아",
       "organizer": "콘테스트코리아 공고 확인",
-      "category": "IT/AI/공학",
+      "category": "대외활동/서포터즈",
       "startDate": "2026-12-30",
       "deadline": "2027-01-29",
       "announcementDate": "",
@@ -2198,52 +2260,16 @@
       "target": "대학생 및 일반인",
       "prizeText": "콘테스트코리아 공고 참조",
       "prizeValue": 0,
-      "url": "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=030910001&str_no=202612240026",
+      "url": "https://www.contestkorea.com/sub/view.php?int_gbn=2&Txt_bcode=040110001&str_no=202612300002",
       "tags": [
-        "AI·에이전트"
+        "SW·개발"
       ],
-      "baseScore": 90,
-      "reason": "전자공학·임베디드·AI·SW 핵심 분야와 직결되어 건국대 전자공학부 2학년 전공 포트폴리오로 강력 추천합니다."
+      "baseScore": 86,
+      "reason": "전공 역량을 실전 프로젝트나 융합 팀 활동으로 확장하기 좋은 공모전입니다."
     },
     {
-      "id": "ck-7f2ca3e641",
-      "title": "9. 제1회 GSC 글로벌영어말하기대회 참가자 모집 (유치부, 초등, 중고등, 대학, 일반)",
-      "source": "콘테스트코리아",
-      "organizer": "콘테스트코리아 공고 확인",
-      "category": "문학/콘텐츠",
-      "startDate": "2026-12-30",
-      "deadline": "2027-01-29",
-      "announcementDate": "",
-      "announcementNote": "주최측 공고 확인",
-      "target": "대학생 및 일반인",
-      "prizeText": "콘테스트코리아 공고 참조",
-      "prizeValue": 0,
-      "url": "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=030310001&str_no=202612240021",
-      "tags": [],
-      "baseScore": 45,
-      "reason": "다양한 분야의 대외활동 경험을 넓히고 싶을 때 참고할 수 있는 공고입니다."
-    },
-    {
-      "id": "ck-923aacff6c",
-      "title": "10. 2027 제11회 ACO 아시아창의력올림피아드",
-      "source": "콘테스트코리아",
-      "organizer": "콘테스트코리아 공고 확인",
-      "category": "기획/아이디어",
-      "startDate": "2026-12-30",
-      "deadline": "2027-01-29",
-      "announcementDate": "",
-      "announcementNote": "주최측 공고 확인",
-      "target": "대학생 및 일반인",
-      "prizeText": "콘테스트코리아 공고 참조",
-      "prizeValue": 0,
-      "url": "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=030310001&str_no=202612240020",
-      "tags": [],
-      "baseScore": 45,
-      "reason": "다양한 분야의 대외활동 경험을 넓히고 싶을 때 참고할 수 있는 공고입니다."
-    },
-    {
-      "id": "ck-d7917e7c04",
-      "title": "1. [(주)리오라] 과외 선생님을 위한 수업일지 자동화 서비스 'Tuto' 베타테스터 1기 모집",
+      "id": "ck-4b7e595834",
+      "title": "2. [(주)리오라] 과외 선생님을 위한 수업일지 자동화 서비스 'Tuto' 베타테스터 1기 모집",
       "source": "콘테스트코리아",
       "organizer": "콘테스트코리아 공고 확인",
       "category": "기획/아이디어",
@@ -2260,8 +2286,8 @@
       "reason": "다양한 분야의 대외활동 경험을 넓히고 싶을 때 참고할 수 있는 공고입니다."
     },
     {
-      "id": "ck-ea00abf8d0",
-      "title": "2. [국비지원-AI캠퍼스] 현장 데이터 기반 Vision AI & 산업분야 Vertical AI 융합 전문가 양성 강남 7회차/종로 8회차",
+      "id": "ck-50446885ee",
+      "title": "3. [국비지원-AI캠퍼스] 현장 데이터 기반 Vision AI & 산업분야 Vertical AI 융합 전문가 양성 강남 7회차/종로 8회차",
       "source": "콘테스트코리아",
       "organizer": "콘테스트코리아 공고 확인",
       "category": "IT/AI/공학",
@@ -2280,8 +2306,8 @@
       "reason": "전자공학·임베디드·AI·SW 핵심 분야와 직결되어 건국대 전자공학부 2학년 전공 포트폴리오로 강력 추천합니다."
     },
     {
-      "id": "ck-17ec95f625",
-      "title": "3. MBN K-미디어 부트캠프 세종 1기 모집",
+      "id": "ck-ea25693a4a",
+      "title": "4. MBN K-미디어 부트캠프 세종 1기 모집",
       "source": "콘테스트코리아",
       "organizer": "콘테스트코리아 공고 확인",
       "category": "대외활동/서포터즈",
@@ -2298,8 +2324,8 @@
       "reason": "다양한 분야의 대외활동 경험을 넓히고 싶을 때 참고할 수 있는 공고입니다."
     },
     {
-      "id": "ck-7b471f5b11",
-      "title": "4. AI 에이전트 「갈비스」 서포터즈 1기 — 같이 놀아 줄 첫 멤버 구해요",
+      "id": "ck-1154eea3a2",
+      "title": "5. AI 에이전트 「갈비스」 서포터즈 1기 — 같이 놀아 줄 첫 멤버 구해요",
       "source": "콘테스트코리아",
       "organizer": "콘테스트코리아 공고 확인",
       "category": "IT/AI/공학",
@@ -2318,8 +2344,8 @@
       "reason": "전자공학·임베디드·AI·SW 핵심 분야와 직결되어 건국대 전자공학부 2학년 전공 포트폴리오로 강력 추천합니다."
     },
     {
-      "id": "ck-e07c0303a2",
-      "title": "5. [부천시] 청년정책 카카오톡 알림서비스 「부천청년정보통」 신청자 모집",
+      "id": "ck-de0e89bb92",
+      "title": "6. [부천시] 청년정책 카카오톡 알림서비스 「부천청년정보통」 신청자 모집",
       "source": "콘테스트코리아",
       "organizer": "콘테스트코리아 공고 확인",
       "category": "기획/아이디어",
@@ -2336,8 +2362,8 @@
       "reason": "다양한 분야의 대외활동 경험을 넓히고 싶을 때 참고할 수 있는 공고입니다."
     },
     {
-      "id": "ck-969b8033be",
-      "title": "6. 2027. 수원청소년문화센터 자치기구 및 동아리 모집",
+      "id": "ck-32c0d17855",
+      "title": "7. 2027. 수원청소년문화센터 자치기구 및 동아리 모집",
       "source": "콘테스트코리아",
       "organizer": "콘테스트코리아 공고 확인",
       "category": "대외활동/서포터즈",
@@ -2354,8 +2380,8 @@
       "reason": "다양한 분야의 대외활동 경험을 넓히고 싶을 때 참고할 수 있는 공고입니다."
     },
     {
-      "id": "ck-e85036b97b",
-      "title": "7. 2027년 부천 청년정책체험단 모집",
+      "id": "ck-0fe7150fab",
+      "title": "8. 2027년 부천 청년정책체험단 모집",
       "source": "콘테스트코리아",
       "organizer": "콘테스트코리아 공고 확인",
       "category": "대외활동/서포터즈",
@@ -2372,8 +2398,8 @@
       "reason": "다양한 분야의 대외활동 경험을 넓히고 싶을 때 참고할 수 있는 공고입니다."
     },
     {
-      "id": "ck-4efa98286c",
-      "title": "8. 초보 작가를 위한 출간 준비 클래스 <작가의 첫걸음: 내 원고가 책이 되는 법> 9기 모집",
+      "id": "ck-84673f762d",
+      "title": "9. 초보 작가를 위한 출간 준비 클래스 <작가의 첫걸음: 내 원고가 책이 되는 법> 9기 모집",
       "source": "콘테스트코리아",
       "organizer": "콘테스트코리아 공고 확인",
       "category": "기획/아이디어",
@@ -2390,8 +2416,8 @@
       "reason": "다양한 분야의 대외활동 경험을 넓히고 싶을 때 참고할 수 있는 공고입니다."
     },
     {
-      "id": "ck-bca5dc0e44",
-      "title": "9. 오모떼 앰버서더 1기 모집",
+      "id": "ck-adf5e5cccc",
+      "title": "10. 오모떼 앰버서더 1기 모집",
       "source": "콘테스트코리아",
       "organizer": "콘테스트코리아 공고 확인",
       "category": "대외활동/서포터즈",
@@ -2406,27 +2432,6 @@
       "tags": [],
       "baseScore": 45,
       "reason": "다양한 분야의 대외활동 경험을 넓히고 싶을 때 참고할 수 있는 공고입니다."
-    },
-    {
-      "id": "ck-decfb9f4d4",
-      "title": "10. [SK텔레콤 × 대전창조경제혁신센터] 2027 대전 고등학생 AI 창업 체험 프로그램 참가자 모집",
-      "source": "콘테스트코리아",
-      "organizer": "콘테스트코리아 공고 확인",
-      "category": "IT/AI/공학",
-      "startDate": "2026-12-30",
-      "deadline": "2027-01-29",
-      "announcementDate": "",
-      "announcementNote": "주최측 공고 확인",
-      "target": "대학생 및 일반인",
-      "prizeText": "콘테스트코리아 공고 참조",
-      "prizeValue": 0,
-      "url": "https://www.contestkorea.com/sub/view.php?int_gbn=2&Txt_bcode=040410001&str_no=202612280004",
-      "tags": [
-        "AI·에이전트",
-        "기술창업"
-      ],
-      "baseScore": 93,
-      "reason": "전자공학·임베디드·AI·SW 핵심 분야와 직결되어 건국대 전자공학부 2학년 전공 포트폴리오로 강력 추천합니다."
     },
     {
       "id": "ck-52be7effd6",
@@ -2772,8 +2777,26 @@
       "reason": "다양한 분야의 대외활동 경험을 넓히고 싶을 때 참고할 수 있는 공고입니다."
     },
     {
-      "id": "ck-7b8f2aaaad",
-      "title": "5. 한국일보 Oral Health Literacy FORUM 2027",
+      "id": "ck-221c126ef3",
+      "title": "5. \n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t한국코크란 학생 서포터즈 2기",
+      "source": "콘테스트코리아",
+      "organizer": "콘테스트코리아 공고 확인",
+      "category": "대외활동/서포터즈",
+      "startDate": "2026-12-30",
+      "deadline": "2027-01-29",
+      "announcementDate": "",
+      "announcementNote": "주최측 공고 확인",
+      "target": "대학생 및 일반인",
+      "prizeText": "콘테스트코리아 공고 참조",
+      "prizeValue": 0,
+      "url": "https://www.contestkorea.com/sub/view.php?int_gbn=2&Txt_bcode=040110001&str_no=202612210003",
+      "tags": [],
+      "baseScore": 45,
+      "reason": "다양한 분야의 대외활동 경험을 넓히고 싶을 때 참고할 수 있는 공고입니다."
+    },
+    {
+      "id": "ck-42ff6a1be5",
+      "title": "6. 한국일보 Oral Health Literacy FORUM 2027",
       "source": "콘테스트코리아",
       "organizer": "콘테스트코리아 공고 확인",
       "category": "IT/AI/공학",
@@ -2790,24 +2813,6 @@
       ],
       "baseScore": 90,
       "reason": "전자공학·임베디드·AI·SW 핵심 분야와 직결되어 건국대 전자공학부 2학년 전공 포트폴리오로 강력 추천합니다."
-    },
-    {
-      "id": "ck-16892353b7",
-      "title": "6. \n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t한국코크란 학생 서포터즈 2기",
-      "source": "콘테스트코리아",
-      "organizer": "콘테스트코리아 공고 확인",
-      "category": "대외활동/서포터즈",
-      "startDate": "2026-12-30",
-      "deadline": "2027-01-29",
-      "announcementDate": "",
-      "announcementNote": "주최측 공고 확인",
-      "target": "대학생 및 일반인",
-      "prizeText": "콘테스트코리아 공고 참조",
-      "prizeValue": 0,
-      "url": "https://www.contestkorea.com/sub/view.php?int_gbn=2&Txt_bcode=040110001&str_no=202612210003",
-      "tags": [],
-      "baseScore": 45,
-      "reason": "다양한 분야의 대외활동 경험을 넓히고 싶을 때 참고할 수 있는 공고입니다."
     },
     {
       "id": "ck-7fb8c9453e",
@@ -2907,24 +2912,6 @@
       ],
       "baseScore": 90,
       "reason": "전자공학·임베디드·AI·SW 핵심 분야와 직결되어 건국대 전자공학부 2학년 전공 포트폴리오로 강력 추천합니다."
-    },
-    {
-      "id": "ck-b75be7c25c",
-      "title": "음악•콩쿠르•댄스 제1회 SCC홀 서초 전국 아마추어 콩쿠르",
-      "source": "콘테스트코리아",
-      "organizer": "콘테스트코리아 공고 확인",
-      "category": "기획/아이디어",
-      "startDate": "2026-12-30",
-      "deadline": "2027-01-29",
-      "announcementDate": "",
-      "announcementNote": "주최측 공고 확인",
-      "target": "대학생 및 일반인",
-      "prizeText": "콘테스트코리아 공고 참조",
-      "prizeValue": 0,
-      "url": "https://www.contestkorea.com/view.php?int_gbn=1&Txt_bcode=030910001&str_no=202612220022",
-      "tags": [],
-      "baseScore": 45,
-      "reason": "다양한 분야의 대외활동 경험을 넓히고 싶을 때 참고할 수 있는 공고입니다."
     },
     {
       "id": "ck-8682a79244",
@@ -3255,19 +3242,19 @@
       "reason": "전자공학·임베디드·AI·SW 핵심 분야와 직결되어 건국대 전자공학부 2학년 전공 포트폴리오로 강력 추천합니다."
     },
     {
-      "id": "we-cb842ab23b",
-      "title": "2027 코스노리 AI 영상 공모전",
+      "id": "we-0e756d36fc",
+      "title": "2026 미미홈 꾸미기 콘테스트 (미미홈꾸)",
       "source": "위비티",
-      "organizer": "㈜코스노리",
+      "organizer": "(주)미미월드",
       "category": "IT/AI/공학",
       "startDate": "2026-12-30",
-      "deadline": "2027-01-30",
+      "deadline": "2027-01-31",
       "announcementDate": "",
       "announcementNote": "주최측 공고 확인",
       "target": "대학생 및 일반인",
       "prizeText": "위비티 공고 참조",
       "prizeValue": 0,
-      "url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=view&gp=3&ix=113109",
+      "url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=view&gp=1&ix=112034",
       "tags": [
         "AI·에이전트"
       ],
@@ -3275,21 +3262,80 @@
       "reason": "전자공학·임베디드·AI·SW 핵심 분야와 직결되어 건국대 전자공학부 2학년 전공 포트폴리오로 강력 추천합니다."
     },
     {
-      "id": "we-2135bcb4bb",
-      "title": "제13회 아트인더글라스 작가 공모전 : 시각예술 전 분야",
+      "id": "we-ed963c6af1",
+      "title": "제4회 현대문학x미래엔 청소년문학상 공모전",
       "source": "위비티",
-      "organizer": "와이넬",
-      "category": "창업/스타트업",
+      "organizer": "현대문학, 미래엔",
+      "category": "디자인/예술",
       "startDate": "2026-12-30",
-      "deadline": "2027-01-30",
+      "deadline": "2027-01-31",
       "announcementDate": "",
       "announcementNote": "주최측 공고 확인",
       "target": "대학생 및 일반인",
       "prizeText": "위비티 공고 참조",
       "prizeValue": 0,
-      "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=26&gbn=view&gp=2&ix=113017",
+      "url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=view&gp=1&ix=109996",
       "tags": [
-        "기술창업"
+        "제품·컨셉디자인"
+      ],
+      "baseScore": 73,
+      "reason": "다양한 분야의 대외활동 경험을 넓히고 싶을 때 참고할 수 있는 공고입니다."
+    },
+    {
+      "id": "we-ca5546b005",
+      "title": "이비터짐 서포터즈(앱 테스터) 모집",
+      "source": "위비티",
+      "organizer": "주식회사 갈라랩스",
+      "category": "대외활동/서포터즈",
+      "startDate": "2026-12-30",
+      "deadline": "2027-01-31",
+      "announcementDate": "",
+      "announcementNote": "주최측 공고 확인",
+      "target": "대학생 및 일반인",
+      "prizeText": "위비티 공고 참조",
+      "prizeValue": 0,
+      "url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=view&gp=2&ix=113151",
+      "tags": [
+        "SW·개발"
+      ],
+      "baseScore": 86,
+      "reason": "전공 역량을 실전 프로젝트나 융합 팀 활동으로 확장하기 좋은 공모전입니다."
+    },
+    {
+      "id": "we-c30ea7c99c",
+      "title": "2027년 당진소년문화의집 청소년운영위원회 꿈아리 신규위원 모집",
+      "source": "위비티",
+      "organizer": "당진청소년문화의집",
+      "category": "기획/아이디어",
+      "startDate": "2026-12-30",
+      "deadline": "2027-01-31",
+      "announcementDate": "",
+      "announcementNote": "주최측 공고 확인",
+      "target": "대학생 및 일반인",
+      "prizeText": "위비티 공고 참조",
+      "prizeValue": 0,
+      "url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=view&gp=3&ix=113123",
+      "tags": [],
+      "baseScore": 45,
+      "reason": "다양한 분야의 대외활동 경험을 넓히고 싶을 때 참고할 수 있는 공고입니다."
+    },
+    {
+      "id": "we-8906b1bd9a",
+      "title": "2027 핀업컨셉디자인어워드",
+      "source": "위비티",
+      "organizer": "한국디자인혁신협회",
+      "category": "창업/스타트업",
+      "startDate": "2026-12-30",
+      "deadline": "2027-01-31",
+      "announcementDate": "",
+      "announcementNote": "주최측 공고 확인",
+      "target": "대학생 및 일반인",
+      "prizeText": "위비티 공고 참조",
+      "prizeValue": 0,
+      "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=26&gbn=view&gp=3&ix=112556",
+      "tags": [
+        "기술창업",
+        "제품·컨셉디자인"
       ],
       "baseScore": 79,
       "reason": "전공 역량을 실전 프로젝트나 융합 팀 활동으로 확장하기 좋은 공모전입니다."
@@ -3417,10 +3463,10 @@
       "reason": "전자공학·임베디드·AI·SW 핵심 분야와 직결되어 건국대 전자공학부 2학년 전공 포트폴리오로 강력 추천합니다."
     },
     {
-      "id": "we-0e756d36fc",
-      "title": "2026 미미홈 꾸미기 콘테스트 (미미홈꾸)",
+      "id": "we-93fc2698ac",
+      "title": "키위웹툰 오픈 기념 웹툰 연재 공모전 - 누구나 작가가 될 수 있다 (2월 1일 마감)",
       "source": "위비티",
-      "organizer": "(주)미미월드",
+      "organizer": "키위웹툰 (키위툴즈)",
       "category": "IT/AI/공학",
       "startDate": "2026-12-30",
       "deadline": "2027-02-01",
@@ -3429,76 +3475,19 @@
       "target": "대학생 및 일반인",
       "prizeText": "위비티 공고 참조",
       "prizeValue": 0,
-      "url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=view&gp=1&ix=112034",
+      "url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=view&gp=2&ix=113145",
       "tags": [
-        "AI·에이전트"
+        "AI·에이전트",
+        "SW·개발"
       ],
       "baseScore": 90,
       "reason": "전자공학·임베디드·AI·SW 핵심 분야와 직결되어 건국대 전자공학부 2학년 전공 포트폴리오로 강력 추천합니다."
     },
     {
-      "id": "we-ed963c6af1",
-      "title": "제4회 현대문학x미래엔 청소년문학상 공모전",
+      "id": "we-2bd421bda4",
+      "title": "청년 예술가 도전 프로젝트 BOOST 100",
       "source": "위비티",
-      "organizer": "현대문학, 미래엔",
-      "category": "디자인/예술",
-      "startDate": "2026-12-30",
-      "deadline": "2027-02-01",
-      "announcementDate": "",
-      "announcementNote": "주최측 공고 확인",
-      "target": "대학생 및 일반인",
-      "prizeText": "위비티 공고 참조",
-      "prizeValue": 0,
-      "url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=view&gp=1&ix=109996",
-      "tags": [
-        "제품·컨셉디자인"
-      ],
-      "baseScore": 73,
-      "reason": "다양한 분야의 대외활동 경험을 넓히고 싶을 때 참고할 수 있는 공고입니다."
-    },
-    {
-      "id": "we-8e9678a891",
-      "title": "2027년 당진소년문화의집 청소년운영위원회 꿈아리 신규위원 모집",
-      "source": "위비티",
-      "organizer": "당진청소년문화의집",
-      "category": "기획/아이디어",
-      "startDate": "2026-12-30",
-      "deadline": "2027-02-01",
-      "announcementDate": "",
-      "announcementNote": "주최측 공고 확인",
-      "target": "대학생 및 일반인",
-      "prizeText": "위비티 공고 참조",
-      "prizeValue": 0,
-      "url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=view&gp=2&ix=113123",
-      "tags": [],
-      "baseScore": 45,
-      "reason": "다양한 분야의 대외활동 경험을 넓히고 싶을 때 참고할 수 있는 공고입니다."
-    },
-    {
-      "id": "we-9e979077ee",
-      "title": "제1회 AI 문해력 경진대회",
-      "source": "위비티",
-      "organizer": "국제AI실무자격검정원(IAPQB)",
-      "category": "IT/AI/공학",
-      "startDate": "2026-12-30",
-      "deadline": "2027-02-01",
-      "announcementDate": "",
-      "announcementNote": "주최측 공고 확인",
-      "target": "대학생 및 일반인",
-      "prizeText": "위비티 공고 참조",
-      "prizeValue": 0,
-      "url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=view&gp=3&ix=113099",
-      "tags": [
-        "AI·에이전트"
-      ],
-      "baseScore": 90,
-      "reason": "전자공학·임베디드·AI·SW 핵심 분야와 직결되어 건국대 전자공학부 2학년 전공 포트폴리오로 강력 추천합니다."
-    },
-    {
-      "id": "we-8906b1bd9a",
-      "title": "2027 핀업컨셉디자인어워드",
-      "source": "위비티",
-      "organizer": "한국디자인혁신협회",
+      "organizer": "MnJ문화복지재단",
       "category": "창업/스타트업",
       "startDate": "2026-12-30",
       "deadline": "2027-02-01",
@@ -3507,31 +3496,9 @@
       "target": "대학생 및 일반인",
       "prizeText": "위비티 공고 참조",
       "prizeValue": 0,
-      "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=26&gbn=view&gp=3&ix=112556",
+      "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=26&gbn=view&gp=2&ix=113062",
       "tags": [
-        "기술창업",
-        "제품·컨셉디자인"
-      ],
-      "baseScore": 79,
-      "reason": "전공 역량을 실전 프로젝트나 융합 팀 활동으로 확장하기 좋은 공모전입니다."
-    },
-    {
-      "id": "we-bf586a13b5",
-      "title": "[국제공모전] IN:SENSE Design Award 2027 (참가비 있음)",
-      "source": "위비티",
-      "organizer": "국제감각디자인협회",
-      "category": "창업/스타트업",
-      "startDate": "2026-12-30",
-      "deadline": "2027-02-01",
-      "announcementDate": "",
-      "announcementNote": "주최측 공고 확인",
-      "target": "대학생 및 일반인",
-      "prizeText": "위비티 공고 참조",
-      "prizeValue": 0,
-      "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=26&gbn=view&gp=3&ix=109741",
-      "tags": [
-        "기술창업",
-        "제품·컨셉디자인"
+        "기술창업"
       ],
       "baseScore": 79,
       "reason": "전공 역량을 실전 프로젝트나 융합 팀 활동으로 확장하기 좋은 공모전입니다."
@@ -3559,40 +3526,37 @@
       "reason": "전자공학·임베디드·AI·SW 핵심 분야와 직결되어 건국대 전자공학부 2학년 전공 포트폴리오로 강력 추천합니다."
     },
     {
-      "id": "we-8a756c138d",
-      "title": "키위웹툰 오픈 기념 웹툰 연재 공모전 - 누구나 작가가 될 수 있다 (2월 1일 마감)",
+      "id": "we-090b5eddac",
+      "title": "제29회 국제앰네스티 언론상 공모",
       "source": "위비티",
-      "organizer": "키위웹툰 (키위툴즈)",
-      "category": "IT/AI/공학",
+      "organizer": "국제앰네스티 한국지부",
+      "category": "기획/아이디어",
       "startDate": "2026-12-30",
-      "deadline": "2027-02-02",
+      "deadline": "2027-02-04",
       "announcementDate": "",
       "announcementNote": "주최측 공고 확인",
       "target": "대학생 및 일반인",
       "prizeText": "위비티 공고 참조",
       "prizeValue": 0,
-      "url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=view&gp=1&ix=113145",
-      "tags": [
-        "AI·에이전트",
-        "SW·개발"
-      ],
-      "baseScore": 90,
-      "reason": "전자공학·임베디드·AI·SW 핵심 분야와 직결되어 건국대 전자공학부 2학년 전공 포트폴리오로 강력 추천합니다."
+      "url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=view&gp=3&ix=113126",
+      "tags": [],
+      "baseScore": 45,
+      "reason": "다양한 분야의 대외활동 경험을 넓히고 싶을 때 참고할 수 있는 공고입니다."
     },
     {
-      "id": "we-2bd421bda4",
-      "title": "청년 예술가 도전 프로젝트 BOOST 100",
+      "id": "we-78ee1782c3",
+      "title": "한솔제지 제9회 인스퍼어워드(9th INSPER Awards)",
       "source": "위비티",
-      "organizer": "MnJ문화복지재단",
+      "organizer": "한솔제지",
       "category": "창업/스타트업",
       "startDate": "2026-12-30",
-      "deadline": "2027-02-02",
+      "deadline": "2027-02-04",
       "announcementDate": "",
       "announcementNote": "주최측 공고 확인",
       "target": "대학생 및 일반인",
       "prizeText": "위비티 공고 참조",
       "prizeValue": 0,
-      "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=26&gbn=view&gp=2&ix=113062",
+      "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=26&gbn=view&gp=3&ix=112909",
       "tags": [
         "기술창업"
       ],
@@ -3618,64 +3582,24 @@
       "reason": "다양한 분야의 대외활동 경험을 넓히고 싶을 때 참고할 수 있는 공고입니다."
     },
     {
-      "id": "ck-616dd2e95a",
-      "title": "미술•디자인•웹툰 한솔제지 제9회 인스퍼어워드(9th INSPER Awards)",
-      "source": "콘테스트코리아",
-      "organizer": "콘테스트코리아 공고 확인",
-      "category": "IT/AI/공학",
+      "id": "we-2cf6a6c19e",
+      "title": "[부산] 2027 MERGE? 개인전 지원 작가 공모",
+      "source": "위비티",
+      "organizer": "복합문화예술공간 MERGE?",
+      "category": "디자인/예술",
       "startDate": "2026-12-30",
-      "deadline": "2027-02-04",
+      "deadline": "2027-02-05",
       "announcementDate": "",
       "announcementNote": "주최측 공고 확인",
       "target": "대학생 및 일반인",
-      "prizeText": "콘테스트코리아 공고 참조",
+      "prizeText": "위비티 공고 참조",
       "prizeValue": 0,
-      "url": "https://www.contestkorea.com/view.php?int_gbn=1&Txt_bcode=030610001&str_no=202612220004",
+      "url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=view&gp=1&ix=113170",
       "tags": [
-        "AI·에이전트",
-        "SW·개발",
         "제품·컨셉디자인"
       ],
-      "baseScore": 90,
-      "reason": "전자공학·임베디드·AI·SW 핵심 분야와 직결되어 건국대 전자공학부 2학년 전공 포트폴리오로 강력 추천합니다."
-    },
-    {
-      "id": "we-066b699bcb",
-      "title": "제29회 국제앰네스티 언론상 공모",
-      "source": "위비티",
-      "organizer": "국제앰네스티 한국지부",
-      "category": "기획/아이디어",
-      "startDate": "2026-12-30",
-      "deadline": "2027-02-05",
-      "announcementDate": "",
-      "announcementNote": "주최측 공고 확인",
-      "target": "대학생 및 일반인",
-      "prizeText": "위비티 공고 참조",
-      "prizeValue": 0,
-      "url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=view&gp=2&ix=113126",
-      "tags": [],
-      "baseScore": 45,
+      "baseScore": 70,
       "reason": "다양한 분야의 대외활동 경험을 넓히고 싶을 때 참고할 수 있는 공고입니다."
-    },
-    {
-      "id": "we-b8de13f1be",
-      "title": "한솔제지 제9회 인스퍼어워드(9th INSPER Awards)",
-      "source": "위비티",
-      "organizer": "한솔제지",
-      "category": "창업/스타트업",
-      "startDate": "2026-12-30",
-      "deadline": "2027-02-05",
-      "announcementDate": "",
-      "announcementNote": "주최측 공고 확인",
-      "target": "대학생 및 일반인",
-      "prizeText": "위비티 공고 참조",
-      "prizeValue": 0,
-      "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=26&gbn=view&gp=2&ix=112909",
-      "tags": [
-        "기술창업"
-      ],
-      "baseScore": 79,
-      "reason": "전공 역량을 실전 프로젝트나 융합 팀 활동으로 확장하기 좋은 공모전입니다."
     },
     {
       "id": "ck-fb8f31e6bd",
@@ -3699,22 +3623,84 @@
       "reason": "전자공학·임베디드·AI·SW 핵심 분야와 직결되어 건국대 전자공학부 2학년 전공 포트폴리오로 강력 추천합니다."
     },
     {
-      "id": "we-f6911a5f35",
+      "id": "we-abee5cb6c4",
       "title": "세이브더칠드런 경인지역본부 인천/경기지역 아동권리옹호 서포터즈 활동 영세이버 18기 모집",
       "source": "위비티",
       "organizer": "세이브더칠드런코리아 경인지역본부",
       "category": "대외활동/서포터즈",
       "startDate": "2026-12-30",
-      "deadline": "2027-02-10",
+      "deadline": "2027-02-09",
       "announcementDate": "",
       "announcementNote": "주최측 공고 확인",
       "target": "대학생 및 일반인",
       "prizeText": "위비티 공고 참조",
       "prizeValue": 0,
-      "url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=view&gp=2&ix=113122",
+      "url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=view&gp=3&ix=113122",
       "tags": [],
       "baseScore": 45,
       "reason": "다양한 분야의 대외활동 경험을 넓히고 싶을 때 참고할 수 있는 공고입니다."
+    },
+    {
+      "id": "we-becf084837",
+      "title": "[2027 남이섬세계책나라축제] 국제 어린이 미술 공모전",
+      "source": "위비티",
+      "organizer": "세계책나라축제위원회(남이섬)",
+      "category": "디자인/예술",
+      "startDate": "2026-12-30",
+      "deadline": "2027-02-12",
+      "announcementDate": "",
+      "announcementNote": "주최측 공고 확인",
+      "target": "대학생 및 일반인",
+      "prizeText": "위비티 공고 참조",
+      "prizeValue": 0,
+      "url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=view&gp=3&ix=113134",
+      "tags": [
+        "제품·컨셉디자인"
+      ],
+      "baseScore": 70,
+      "reason": "다양한 분야의 대외활동 경험을 넓히고 싶을 때 참고할 수 있는 공고입니다."
+    },
+    {
+      "id": "we-c6d40a7906",
+      "title": "[2027 남이섬세계책나라축제] 대학생(대학원생) 일러스트레이션 공모전 - 2027 나미 루키즈",
+      "source": "위비티",
+      "organizer": "세계책나라축제위원회",
+      "category": "IT/AI/공학",
+      "startDate": "2026-12-30",
+      "deadline": "2027-02-12",
+      "announcementDate": "",
+      "announcementNote": "주최측 공고 확인",
+      "target": "대학생 및 일반인",
+      "prizeText": "위비티 공고 참조",
+      "prizeValue": 0,
+      "url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=view&gp=3&ix=113127",
+      "tags": [
+        "AI·에이전트"
+      ],
+      "baseScore": 93,
+      "reason": "전자공학·임베디드·AI·SW 핵심 분야와 직결되어 건국대 전자공학부 2학년 전공 포트폴리오로 강력 추천합니다."
+    },
+    {
+      "id": "ck-20ab3f69b0",
+      "title": "미술•디자인•웹툰 [2027 남이섬세계책나라축제] 국제 어린이 미술 공모전",
+      "source": "콘테스트코리아",
+      "organizer": "콘테스트코리아 공고 확인",
+      "category": "IT/AI/공학",
+      "startDate": "2026-12-30",
+      "deadline": "2027-02-12",
+      "announcementDate": "",
+      "announcementNote": "주최측 공고 확인",
+      "target": "대학생 및 일반인",
+      "prizeText": "콘테스트코리아 공고 참조",
+      "prizeValue": 0,
+      "url": "https://www.contestkorea.com/view.php?int_gbn=1&Txt_bcode=030610001&str_no=202612290003",
+      "tags": [
+        "AI·에이전트",
+        "SW·개발",
+        "제품·컨셉디자인"
+      ],
+      "baseScore": 90,
+      "reason": "전자공학·임베디드·AI·SW 핵심 분야와 직결되어 건국대 전자공학부 2학년 전공 포트폴리오로 강력 추천합니다."
     },
     {
       "id": "ck-48086c084a",
@@ -3739,44 +3725,24 @@
       "reason": "전자공학·임베디드·AI·SW 핵심 분야와 직결되어 건국대 전자공학부 2학년 전공 포트폴리오로 강력 추천합니다."
     },
     {
-      "id": "we-ce9e991269",
-      "title": "[2027 남이섬세계책나라축제] 국제 어린이 미술 공모전",
+      "id": "we-96916f1129",
+      "title": "크리크루 오픈 기념 SeeU Re:Voice 창작 공모전",
       "source": "위비티",
-      "organizer": "세계책나라축제위원회(남이섬)",
+      "organizer": "(주)SBS A&T TEAM SeeU",
       "category": "디자인/예술",
       "startDate": "2026-12-30",
-      "deadline": "2027-02-13",
+      "deadline": "2027-02-14",
       "announcementDate": "",
       "announcementNote": "주최측 공고 확인",
       "target": "대학생 및 일반인",
       "prizeText": "위비티 공고 참조",
       "prizeValue": 0,
-      "url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=view&gp=2&ix=113134",
+      "url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=view&gp=3&ix=113128",
       "tags": [
         "제품·컨셉디자인"
       ],
       "baseScore": 70,
       "reason": "다양한 분야의 대외활동 경험을 넓히고 싶을 때 참고할 수 있는 공고입니다."
-    },
-    {
-      "id": "we-5d8dfa5999",
-      "title": "[2027 남이섬세계책나라축제] 대학생(대학원생) 일러스트레이션 공모전 - 2027 나미 루키즈",
-      "source": "위비티",
-      "organizer": "세계책나라축제위원회",
-      "category": "IT/AI/공학",
-      "startDate": "2026-12-30",
-      "deadline": "2027-02-13",
-      "announcementDate": "",
-      "announcementNote": "주최측 공고 확인",
-      "target": "대학생 및 일반인",
-      "prizeText": "위비티 공고 참조",
-      "prizeValue": 0,
-      "url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=view&gp=2&ix=113127",
-      "tags": [
-        "AI·에이전트"
-      ],
-      "baseScore": 93,
-      "reason": "전자공학·임베디드·AI·SW 핵심 분야와 직결되어 건국대 전자공학부 2학년 전공 포트폴리오로 강력 추천합니다."
     },
     {
       "id": "ck-42b8e9af02",
@@ -3792,26 +3758,6 @@
       "prizeText": "콘테스트코리아 공고 참조",
       "prizeValue": 0,
       "url": "https://www.contestkorea.com/view.php?int_gbn=1&Txt_bcode=031210001&str_no=202612210023",
-      "tags": [
-        "제품·컨셉디자인"
-      ],
-      "baseScore": 70,
-      "reason": "다양한 분야의 대외활동 경험을 넓히고 싶을 때 참고할 수 있는 공고입니다."
-    },
-    {
-      "id": "we-25984f555d",
-      "title": "크리크루 오픈 기념 SeeU Re:Voice 창작 공모전",
-      "source": "위비티",
-      "organizer": "(주)SBS A&T TEAM SeeU",
-      "category": "디자인/예술",
-      "startDate": "2026-12-30",
-      "deadline": "2027-02-15",
-      "announcementDate": "",
-      "announcementNote": "주최측 공고 확인",
-      "target": "대학생 및 일반인",
-      "prizeText": "위비티 공고 참조",
-      "prizeValue": 0,
-      "url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=view&gp=2&ix=113128",
       "tags": [
         "제품·컨셉디자인"
       ],
@@ -3841,19 +3787,39 @@
       "reason": "전자공학·임베디드·AI·SW 핵심 분야와 직결되어 건국대 전자공학부 2학년 전공 포트폴리오로 강력 추천합니다."
     },
     {
-      "id": "we-e0869596dc",
-      "title": "제11회 현대키즈모터쇼",
+      "id": "we-56c9b16770",
+      "title": "2027 삼각산금암미술관 은평 공예 공모전",
       "source": "위비티",
-      "organizer": "현대자동차",
-      "category": "창업/스타트업",
+      "organizer": "은평역사한옥박물관",
+      "category": "디자인/예술",
       "startDate": "2026-12-30",
-      "deadline": "2027-02-22",
+      "deadline": "2027-02-16",
       "announcementDate": "",
       "announcementNote": "주최측 공고 확인",
       "target": "대학생 및 일반인",
       "prizeText": "위비티 공고 참조",
       "prizeValue": 0,
-      "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=26&gbn=view&gp=2&ix=112985",
+      "url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=view&gp=2&ix=113165",
+      "tags": [
+        "제품·컨셉디자인"
+      ],
+      "baseScore": 70,
+      "reason": "다양한 분야의 대외활동 경험을 넓히고 싶을 때 참고할 수 있는 공고입니다."
+    },
+    {
+      "id": "we-6a17ef9a99",
+      "title": "제11회 현대키즈모터쇼",
+      "source": "위비티",
+      "organizer": "현대자동차",
+      "category": "창업/스타트업",
+      "startDate": "2026-12-30",
+      "deadline": "2027-02-21",
+      "announcementDate": "",
+      "announcementNote": "주최측 공고 확인",
+      "target": "대학생 및 일반인",
+      "prizeText": "위비티 공고 참조",
+      "prizeValue": 0,
+      "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=26&gbn=view&gp=3&ix=112985",
       "tags": [
         "기술창업"
       ],
@@ -3887,7 +3853,7 @@
       "organizer": "컴투스",
       "category": "IT/AI/공학",
       "startDate": "2026-12-30",
-      "deadline": "2027-02-26",
+      "deadline": "2027-02-25",
       "announcementDate": "",
       "announcementNote": "주최측 공고 확인",
       "target": "대학생 및 일반인",
@@ -3897,6 +3863,26 @@
       "tags": [
         "AI·에이전트",
         "SW·개발"
+      ],
+      "baseScore": 90,
+      "reason": "전자공학·임베디드·AI·SW 핵심 분야와 직결되어 건국대 전자공학부 2학년 전공 포트폴리오로 강력 추천합니다."
+    },
+    {
+      "id": "we-6625a86f4f",
+      "title": "농업가치 확산을 위한 농심천심 대학(원)생 논문 공모전",
+      "source": "위비티",
+      "organizer": "농업협동조합중앙회",
+      "category": "IT/AI/공학",
+      "startDate": "2026-12-30",
+      "deadline": "2027-02-26",
+      "announcementDate": "",
+      "announcementNote": "주최측 공고 확인",
+      "target": "대학생 및 일반인",
+      "prizeText": "위비티 공고 참조",
+      "prizeValue": 0,
+      "url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=view&gp=1&ix=111899",
+      "tags": [
+        "AI·에이전트"
       ],
       "baseScore": 90,
       "reason": "전자공학·임베디드·AI·SW 핵심 분야와 직결되어 건국대 전자공학부 2학년 전공 포트폴리오로 강력 추천합니다."
@@ -3924,21 +3910,42 @@
       "reason": "전자공학·임베디드·AI·SW 핵심 분야와 직결되어 건국대 전자공학부 2학년 전공 포트폴리오로 강력 추천합니다."
     },
     {
-      "id": "we-6625a86f4f",
-      "title": "농업가치 확산을 위한 농심천심 대학(원)생 논문 공모전",
+      "id": "we-dad4cd7939",
+      "title": "2026 제 2회 김복남맥주 BOK PLAY 영상공모전",
       "source": "위비티",
-      "organizer": "농업협동조합중앙회",
-      "category": "IT/AI/공학",
+      "organizer": "주식회사 맛쎈푸드",
+      "category": "디자인/예술",
       "startDate": "2026-12-30",
-      "deadline": "2027-02-27",
+      "deadline": "2027-02-28",
       "announcementDate": "",
       "announcementNote": "주최측 공고 확인",
       "target": "대학생 및 일반인",
       "prizeText": "위비티 공고 참조",
       "prizeValue": 0,
-      "url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=view&gp=1&ix=111899",
+      "url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=view&gp=2&ix=113138",
       "tags": [
-        "AI·에이전트"
+        "제품·컨셉디자인"
+      ],
+      "baseScore": 70,
+      "reason": "다양한 분야의 대외활동 경험을 넓히고 싶을 때 참고할 수 있는 공고입니다."
+    },
+    {
+      "id": "we-01a298c593",
+      "title": "2027 레드버튼 보드게임 공모전",
+      "source": "위비티",
+      "organizer": "(주)레드버튼",
+      "category": "IT/AI/공학",
+      "startDate": "2026-12-30",
+      "deadline": "2027-02-28",
+      "announcementDate": "",
+      "announcementNote": "주최측 공고 확인",
+      "target": "대학생 및 일반인",
+      "prizeText": "위비티 공고 참조",
+      "prizeValue": 0,
+      "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=21&gbn=view&gp=1&ix=112650",
+      "tags": [
+        "AI·에이전트",
+        "SW·개발"
       ],
       "baseScore": 90,
       "reason": "전자공학·임베디드·AI·SW 핵심 분야와 직결되어 건국대 전자공학부 2학년 전공 포트폴리오로 강력 추천합니다."
@@ -3964,45 +3971,24 @@
       "reason": "다양한 분야의 대외활동 경험을 넓히고 싶을 때 참고할 수 있는 공고입니다."
     },
     {
-      "id": "we-dad4cd7939",
-      "title": "2026 제 2회 김복남맥주 BOK PLAY 영상공모전",
+      "id": "we-657f679f8e",
+      "title": "(참가비 있음) 2027 제2회 KCO 신진 작곡 공모전 (코리안챔버오케스트라) (포스터 변경)",
       "source": "위비티",
-      "organizer": "주식회사 맛쎈푸드",
-      "category": "디자인/예술",
+      "organizer": "코리안챔버오케스트라",
+      "category": "창업/스타트업",
       "startDate": "2026-12-30",
-      "deadline": "2027-03-01",
+      "deadline": "2027-03-02",
       "announcementDate": "",
       "announcementNote": "주최측 공고 확인",
       "target": "대학생 및 일반인",
       "prizeText": "위비티 공고 참조",
       "prizeValue": 0,
-      "url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=view&gp=2&ix=113138",
+      "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=26&gbn=view&gp=2&ix=113078",
       "tags": [
-        "제품·컨셉디자인"
+        "기술창업"
       ],
-      "baseScore": 70,
-      "reason": "다양한 분야의 대외활동 경험을 넓히고 싶을 때 참고할 수 있는 공고입니다."
-    },
-    {
-      "id": "we-01a298c593",
-      "title": "2027 레드버튼 보드게임 공모전",
-      "source": "위비티",
-      "organizer": "(주)레드버튼",
-      "category": "IT/AI/공학",
-      "startDate": "2026-12-30",
-      "deadline": "2027-03-01",
-      "announcementDate": "",
-      "announcementNote": "주최측 공고 확인",
-      "target": "대학생 및 일반인",
-      "prizeText": "위비티 공고 참조",
-      "prizeValue": 0,
-      "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=21&gbn=view&gp=1&ix=112650",
-      "tags": [
-        "AI·에이전트",
-        "SW·개발"
-      ],
-      "baseScore": 90,
-      "reason": "전자공학·임베디드·AI·SW 핵심 분야와 직결되어 건국대 전자공학부 2학년 전공 포트폴리오로 강력 추천합니다."
+      "baseScore": 79,
+      "reason": "전공 역량을 실전 프로젝트나 융합 팀 활동으로 확장하기 좋은 공모전입니다."
     },
     {
       "id": "ck-e12ab00ff0",
@@ -4023,39 +4009,19 @@
       "reason": "다양한 분야의 대외활동 경험을 넓히고 싶을 때 참고할 수 있는 공고입니다."
     },
     {
-      "id": "we-657f679f8e",
-      "title": "(참가비 있음) 2027 제2회 KCO 신진 작곡 공모전 (코리안챔버오케스트라) (포스터 변경)",
-      "source": "위비티",
-      "organizer": "코리안챔버오케스트라",
-      "category": "창업/스타트업",
-      "startDate": "2026-12-30",
-      "deadline": "2027-03-03",
-      "announcementDate": "",
-      "announcementNote": "주최측 공고 확인",
-      "target": "대학생 및 일반인",
-      "prizeText": "위비티 공고 참조",
-      "prizeValue": 0,
-      "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=26&gbn=view&gp=2&ix=113078",
-      "tags": [
-        "기술창업"
-      ],
-      "baseScore": 79,
-      "reason": "전공 역량을 실전 프로젝트나 융합 팀 활동으로 확장하기 좋은 공모전입니다."
-    },
-    {
-      "id": "we-2d9d58ddd4",
+      "id": "we-9eaf55f6d3",
       "title": "제3회 화성시 영아티스트 콩쿠르 참가자 모집",
       "source": "위비티",
       "organizer": "(사)도이치음악협회",
       "category": "창업/스타트업",
       "startDate": "2026-12-30",
-      "deadline": "2027-03-08",
+      "deadline": "2027-03-07",
       "announcementDate": "",
       "announcementNote": "주최측 공고 확인",
       "target": "대학생 및 일반인",
       "prizeText": "위비티 공고 참조",
       "prizeValue": 0,
-      "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=26&gbn=view&gp=2&ix=112995",
+      "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=26&gbn=view&gp=3&ix=112995",
       "tags": [
         "기술창업"
       ],
@@ -4101,13 +4067,33 @@
       "reason": "전자공학·임베디드·AI·SW 핵심 분야와 직결되어 건국대 전자공학부 2학년 전공 포트폴리오로 강력 추천합니다."
     },
     {
+      "id": "we-996ff3829f",
+      "title": "제1회 프리미어 국제 음악콩쿠르 (2027)",
+      "source": "위비티",
+      "organizer": "디아트원(TheArtOne)",
+      "category": "디자인/예술",
+      "startDate": "2026-12-30",
+      "deadline": "2027-03-15",
+      "announcementDate": "",
+      "announcementNote": "주최측 공고 확인",
+      "target": "대학생 및 일반인",
+      "prizeText": "위비티 공고 참조",
+      "prizeValue": 0,
+      "url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=view&gp=2&ix=113159",
+      "tags": [
+        "제품·컨셉디자인"
+      ],
+      "baseScore": 70,
+      "reason": "다양한 분야의 대외활동 경험을 넓히고 싶을 때 참고할 수 있는 공고입니다."
+    },
+    {
       "id": "we-b8fd876d66",
       "title": "제5회 나를 닮은 책 속의 얼굴 그림 공모전",
       "source": "위비티",
       "organizer": "국립어린이청소년도서관",
       "category": "창업/스타트업",
       "startDate": "2026-12-30",
-      "deadline": "2027-03-20",
+      "deadline": "2027-03-19",
       "announcementDate": "",
       "announcementNote": "주최측 공고 확인",
       "target": "대학생 및 일반인",
@@ -4141,42 +4127,44 @@
       "reason": "전자공학·임베디드·AI·SW 핵심 분야와 직결되어 건국대 전자공학부 2학년 전공 포트폴리오로 강력 추천합니다."
     },
     {
-      "id": "ck-54aa8e2c03",
-      "title": "스포츠 2027 아산 이봉주 희망나눔 마라톤",
-      "source": "콘테스트코리아",
-      "organizer": "콘테스트코리아 공고 확인",
-      "category": "기획/아이디어",
-      "startDate": "2026-12-30",
-      "deadline": "2027-04-30",
-      "announcementDate": "",
-      "announcementNote": "주최측 공고 확인",
-      "target": "대학생 및 일반인",
-      "prizeText": "콘테스트코리아 공고 참조",
-      "prizeValue": 0,
-      "url": "https://www.contestkorea.com/view.php?int_gbn=1&Txt_bcode=030810001&str_no=202612160024",
-      "tags": [],
-      "baseScore": 45,
-      "reason": "다양한 분야의 대외활동 경험을 넓히고 싶을 때 참고할 수 있는 공고입니다."
-    },
-    {
-      "id": "we-a42245f114",
-      "title": "2027 청주국제공예공모전",
+      "id": "we-527174e263",
+      "title": "디아트원 협연자 콩쿠르 (2027)",
       "source": "위비티",
-      "organizer": "청주공예비엔날레조직위원회",
-      "category": "창업/스타트업",
+      "organizer": "디아트원(TheArtOne)",
+      "category": "디자인/예술",
       "startDate": "2026-12-30",
-      "deadline": "2027-05-06",
+      "deadline": "2027-04-03",
       "announcementDate": "",
       "announcementNote": "주최측 공고 확인",
       "target": "대학생 및 일반인",
       "prizeText": "위비티 공고 참조",
       "prizeValue": 0,
-      "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=26&gbn=view&gp=3&ix=109564",
+      "url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=view&gp=2&ix=113160",
       "tags": [
-        "기술창업"
+        "제품·컨셉디자인"
       ],
-      "baseScore": 79,
-      "reason": "전공 역량을 실전 프로젝트나 융합 팀 활동으로 확장하기 좋은 공모전입니다."
+      "baseScore": 70,
+      "reason": "다양한 분야의 대외활동 경험을 넓히고 싶을 때 참고할 수 있는 공고입니다."
+    },
+    {
+      "id": "we-f4003c2a08",
+      "title": "제1회 프리미어 아마추어 전국 콩쿠르 (2027)",
+      "source": "위비티",
+      "organizer": "디아트원(TheArtOne)",
+      "category": "디자인/예술",
+      "startDate": "2026-12-30",
+      "deadline": "2027-04-14",
+      "announcementDate": "",
+      "announcementNote": "주최측 공고 확인",
+      "target": "대학생 및 일반인",
+      "prizeText": "위비티 공고 참조",
+      "prizeValue": 0,
+      "url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=view&gp=2&ix=113161",
+      "tags": [
+        "제품·컨셉디자인"
+      ],
+      "baseScore": 70,
+      "reason": "다양한 분야의 대외활동 경험을 넓히고 싶을 때 참고할 수 있는 공고입니다."
     },
     {
       "id": "ck-c30407749c",
@@ -4299,7 +4287,7 @@
       "organizer": "파파나나 에이전시",
       "category": "창업/스타트업",
       "startDate": "2026-12-30",
-      "deadline": "2028-01-01",
+      "deadline": "2027-12-31",
       "announcementDate": "",
       "announcementNote": "주최측 공고 확인",
       "target": "대학생 및 일반인",
